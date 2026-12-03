@@ -57,9 +57,15 @@ class _PresetsScreenState extends ConsumerState<PresetsScreen> {
     final filteredPresets = allPresets.where((p) {
       final matchesSearch =
           _searchQuery.isEmpty ||
-          p.title.toLowerCase().contains(_searchQuery.toLowerCase()) ||
-          p.samplePurpose.toLowerCase().contains(_searchQuery.toLowerCase()) ||
-          p.category.toLowerCase().contains(_searchQuery.toLowerCase());
+          presetTitleLabel(p.id, p.title, l10n)
+              .toLowerCase()
+              .contains(_searchQuery.toLowerCase()) ||
+          p.localizedSamplePurpose(l10n)
+              .toLowerCase()
+              .contains(_searchQuery.toLowerCase()) ||
+          presetCategoryLabel(p.category, l10n)
+              .toLowerCase()
+              .contains(_searchQuery.toLowerCase());
 
       final matchesCategory =
           _selectedCategory == 'Semua' ||
@@ -259,7 +265,9 @@ class _PresetsScreenState extends ConsumerState<PresetsScreen> {
     WatermarkConfig activeConfig,
   ) {
     final l10n = AppLocalizations.of(context)!;
-    final isCurrent = activeConfig.purpose == preset.samplePurpose;
+    final localizedPurpose = preset.localizedSamplePurpose(l10n);
+    final isCurrent = activeConfig.purpose == localizedPurpose ||
+        activeConfig.purpose == preset.samplePurpose;
 
     return Padding(
       padding: const EdgeInsets.only(bottom: 12),
@@ -399,7 +407,7 @@ class _PresetsScreenState extends ConsumerState<PresetsScreen> {
                   border: Border.all(color: AppColors.border),
                 ),
                 child: Text(
-                  preset.samplePurpose,
+                  localizedPurpose,
                   style: const TextStyle(
                     fontSize: 12,
                     fontFamily: 'monospace',
@@ -429,13 +437,17 @@ class _PresetsScreenState extends ConsumerState<PresetsScreen> {
                         unawaited(
                           ref
                               .read(watermarkConfigProvider.notifier)
-                              .applyPreset(preset),
+                              .applyPreset(
+                                preset,
+                                purposeOverride: localizedPurpose,
+                                subtextOverride: preset.localizedSubtext(l10n),
+                              ),
                         );
                         context.go('/');
                         // Presets carry placeholders like [NAMA BANK]: say
                         // what to fill in, the field highlights it too.
                         final ph = WatermarkConfig.placeholderPattern
-                            .firstMatch(preset.samplePurpose)
+                            .firstMatch(localizedPurpose)
                             ?.group(0);
                         final applied = l10n.presetApplied(
                           presetTitleLabel(preset.id, preset.title, l10n),

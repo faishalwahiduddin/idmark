@@ -1395,4 +1395,124 @@ class AppLocalizationsSu extends AppLocalizations {
   @override
   String get exportFormatSessionNote =>
       'Lumaku pikeun ékspor ieu. Format bawaan disetél dina Setélan.';
+
+  @override
+  String get presetPurposeBank => 'VÉRIFIKASI REKENING BANK [NAMA BANK]';
+
+  @override
+  String get presetSubtextBank => 'HUSUS MUKA REKENING ANYAR';
+
+  @override
+  String get presetPurposeBankUpdate =>
+      'PANGANYARAN DATA NASABAH BANK [NAMA BANK]';
+
+  @override
+  String get presetSubtextBankUpdate => 'DOKUMÉN VÉRIFIKASI INTERNAL CABANG';
+
+  @override
+  String get presetPurposeFintech => 'VÉRIFIKASI INJEUMAN RESMI [NAMA FINTECH]';
+
+  @override
+  String get presetSubtextFintech => 'DILARANG PIKEUN APLIKASI SÉJÉN';
+
+  @override
+  String get presetPurposePaylater =>
+      'VÉRIFIKASI LIMIT PAYLATER [NAMA PROVIDER]';
+
+  @override
+  String get presetSubtextPaylater => 'NGAN PIKEUN SAKALI PANGAJUAN';
+
+  @override
+  String get presetPurposeJob => 'VÉRIFIKASI RÉKRUTMÉN PT [NAMA PERUSAHAAN]';
+
+  @override
+  String get presetSubtextJob => 'ARSIP TIM RÉKRUTMÉN HRD';
+
+  @override
+  String get presetPurposeHrOnboarding =>
+      'BERKAS ONBOARDING KARYAWAN PT [NAMA PT]';
+
+  @override
+  String get presetSubtextHrOnboarding => 'DOKUMÉN KONTRAK GAWE INTERNAL';
+
+  @override
+  String get presetPurposeRental => 'VÉRIFIKASI SÉWA KENDARAAN [RENTAL XYZ]';
+
+  @override
+  String get presetSubtextRental =>
+      'JAMINAN SÉWA BERLAKU DUGI KA TANGGAL BALIK';
+
+  @override
+  String get presetPurposeHotel => 'VÉRIFIKASI RÉSERVASI MONDOK [NAMA HOTÉL]';
+
+  @override
+  String get presetSubtextHotel => 'NGAN PIKEUN BUKTI IDÉNTITAS SÉMAH';
+
+  @override
+  String get presetPurposeTelco => 'VÉRIFIKASI RÉGISTRASI SIM [PROVIDER]';
+
+  @override
+  String get presetSubtextTelco =>
+      'LUYUNGAN SARENG ATURAN KOMINFO RÉPUBLIK INDONÉSIA';
+
+  @override
+  String get presetPurposeSimReplace => 'GANTI KARTU SIM GERAI [PROVIDER]';
+
+  @override
+  String get presetSubtextSimReplace => 'VALIDASI IDÉNTITAS NU BOGA NOMER';
+
+  @override
+  String get presetPurposeKredit => 'VÉRIFIKASI PANGAJUAN KRÉDIT [LEASING ABC]';
+
+  @override
+  String get presetSubtextKredit => 'HUSUS BERKAS SURVÉY KRÉDIT';
+
+  @override
+  String get presetPurposeKpr =>
+      'VÉRIFIKASI BERKAS PANGAJUAN KPR [DEVELOPER/BANK]';
+
+  @override
+  String get presetSubtextKpr => 'DOKUMÉN KALENGKEPAN APLIKASI KRÉDIT IMAH';
+
+  @override
+  String get presetPurposeInvestment =>
+      'VÉRIFIKASI AKUN INVÉSTASI [SÉKURITAS ABC]';
+
+  @override
+  String get presetSubtextInvestment => 'KYC MUKA REKENING DANA NASABAH (RDN)';
+
+  @override
+  String get presetPurposeCrypto =>
+      'VÉRIFIKASI KYC EXCHANGE KRIPTO [NAMA PLATFORM]';
+
+  @override
+  String get presetSubtextCrypto => 'VALIDASI IDÉNTITAS RESMI BAPPEBTI';
+
+  @override
+  String get presetPurposeEcommerce =>
+      'VÉRIFIKASI TOKO [NAMA TOKO] MARKETPLACE';
+
+  @override
+  String get presetSubtextEcommerce => 'VÉRIFIKASI NU JUAL RESMI';
+
+  @override
+  String get presetPurposeBpjs =>
+      'VÉRIFIKASI KLAIM MANFAAT BPJS KETENAGAKERJAAN';
+
+  @override
+  String get presetSubtextBpjs => 'PANGAJUAN KLAIM RESMI PESERTA';
+
+  @override
+  String get presetPurposeGovKelurahan =>
+      'NGURUS SURAT KATERANGAN KELURAHAN [NAMA DAÉRAH]';
+
+  @override
+  String get presetSubtextGovKelurahan => 'ARSIP PALAYANAN WARGA NAGARA';
+
+  @override
+  String get presetPurposeGlobalKyc =>
+      'FOR KYC COMPLIANCE VERIFICATION ONLY [INSTITUTION]';
+
+  @override
+  String get presetSubtextGlobalKyc => 'NOT VALID FOR ANY OTHER TRANSACTION';
 }

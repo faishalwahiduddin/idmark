@@ -1420,4 +1420,132 @@ class AppLocalizationsEs extends AppLocalizations {
   @override
   String get exportFormatSessionNote =>
       'Se aplica a esta exportación. El formato predeterminado se define en Ajustes.';
+
+  @override
+  String get presetPurposeBank =>
+      'VERIFICACIÓN DE CUENTA BANCARIA [NOMBRE DEL BANCO]';
+
+  @override
+  String get presetSubtextBank => 'SOLO PARA APERTURA DE NUEVA CUENTA';
+
+  @override
+  String get presetPurposeBankUpdate =>
+      'ACTUALIZACIÓN DE DATOS BANCARIOS [NOMBRE DEL BANCO]';
+
+  @override
+  String get presetSubtextBankUpdate =>
+      'DOCUMENTO DE VERIFICACIÓN INTERNA DE SUCURSAL';
+
+  @override
+  String get presetPurposeFintech =>
+      'VERIFICACIÓN DE PRÉSTAMO OFICIAL [NOMBRE FINTECH]';
+
+  @override
+  String get presetSubtextFintech => 'NO VÁLIDO PARA OTRAS APLICACIONES';
+
+  @override
+  String get presetPurposePaylater =>
+      'VERIFICACIÓN DE LÍMITE PAYLATER [PROVEEDOR]';
+
+  @override
+  String get presetSubtextPaylater => 'VÁLIDO SOLO PARA UNA SOLICITUD';
+
+  @override
+  String get presetPurposeJob =>
+      'VERIFICACIÓN DE RECLUTAMIENTO [NOMBRE EMPRESA]';
+
+  @override
+  String get presetSubtextJob => 'ARCHIVO DEL EQUIPO DE RR. HH.';
+
+  @override
+  String get presetPurposeHrOnboarding =>
+      'EXPEDIENTE DE INGRESO DE EMPLEADO [EMPRESA]';
+
+  @override
+  String get presetSubtextHrOnboarding =>
+      'DOCUMENTO DE CONTRATO LABORAL INTERNO';
+
+  @override
+  String get presetPurposeRental =>
+      'VERIFICACIÓN DE ALQUILER DE VEHÍCULO [RENTAL]';
+
+  @override
+  String get presetSubtextRental =>
+      'GARANTÍA VÁLIDA HASTA LA FECHA DE DEVOLUCIÓN';
+
+  @override
+  String get presetPurposeHotel =>
+      'VERIFICACIÓN DE RESERVA DE HOTEL [NOMBRE HOTEL]';
+
+  @override
+  String get presetSubtextHotel => 'SOLO PARA IDENTIFICACIÓN DE HUÉSPEDES';
+
+  @override
+  String get presetPurposeTelco => 'VERIFICACIÓN DE REGISTRO DE SIM [OPERADOR]';
+
+  @override
+  String get presetSubtextTelco => 'SEGÚN NORMATIVA DE TELECOMUNICACIONES';
+
+  @override
+  String get presetPurposeSimReplace =>
+      'REEMPLAZO DE TARJETA SIM EN TIENDA [OPERADOR]';
+
+  @override
+  String get presetSubtextSimReplace => 'VALIDACIÓN DE IDENTIDAD DEL TITULAR';
+
+  @override
+  String get presetPurposeKredit =>
+      'VERIFICACIÓN DE SOLICITUD DE CRÉDITO [FINANCIERA]';
+
+  @override
+  String get presetSubtextKredit => 'EXCLUSIVO PARA EXPEDIENTE DE EVALUACIÓN';
+
+  @override
+  String get presetPurposeKpr =>
+      'VERIFICACIÓN DE SOLICITUD HIPOTECARIA [BANCO]';
+
+  @override
+  String get presetSubtextKpr =>
+      'DOCUMENTO COMPLEMENTARIO DE CRÉDITO HIPOTECARIO';
+
+  @override
+  String get presetPurposeInvestment =>
+      'VERIFICACIÓN DE CUENTA DE INVERSIÓN [BRÓKER]';
+
+  @override
+  String get presetSubtextInvestment => 'KYC PARA APERTURA DE CUENTA DE FONDOS';
+
+  @override
+  String get presetPurposeCrypto =>
+      'VERIFICACIÓN KYC DE EXCHANGE CRIPTO [PLATAFORMA]';
+
+  @override
+  String get presetSubtextCrypto => 'VALIDACIÓN OFICIAL DE IDENTIDAD';
+
+  @override
+  String get presetPurposeEcommerce =>
+      'VERIFICACIÓN DE TIENDA [NOMBRE TIENDA] MARKETPLACE';
+
+  @override
+  String get presetSubtextEcommerce => 'VERIFICACIÓN DE VENDEDOR OFICIAL';
+
+  @override
+  String get presetPurposeBpjs => 'VERIFICACIÓN DE RECLAMO DE SEGURIDAD SOCIAL';
+
+  @override
+  String get presetSubtextBpjs => 'SOLICITUD OFICIAL DEL AFILIADO';
+
+  @override
+  String get presetPurposeGovKelurahan =>
+      'TRÁMITE DE CERTIFICADO MUNICIPAL [LOCALIDAD]';
+
+  @override
+  String get presetSubtextGovKelurahan => 'ARCHIVO DE SERVICIO AL CIUDADANO';
+
+  @override
+  String get presetPurposeGlobalKyc =>
+      'FOR KYC COMPLIANCE VERIFICATION ONLY [INSTITUTION]';
+
+  @override
+  String get presetSubtextGlobalKyc => 'NOT VALID FOR ANY OTHER TRANSACTION';
 }

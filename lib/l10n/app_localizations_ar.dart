@@ -1386,4 +1386,117 @@ class AppLocalizationsAr extends AppLocalizations {
   @override
   String get exportFormatSessionNote =>
       'ينطبق على هذا التصدير. تُضبط الصيغة الافتراضية من الإعدادات.';
+
+  @override
+  String get presetPurposeBank => 'التحقق من حساب بنكي [اسم البنك]';
+
+  @override
+  String get presetSubtextBank => 'لفتح حساب جديد فقط';
+
+  @override
+  String get presetPurposeBankUpdate => 'تحديث بيانات عميل البنك [اسم البنك]';
+
+  @override
+  String get presetSubtextBankUpdate => 'وثيقة تحقق داخلية للفرع';
+
+  @override
+  String get presetPurposeFintech => 'التحقق من قرض رسمي [اسم المنصة]';
+
+  @override
+  String get presetSubtextFintech => 'يُحظر استخدامها لتطبيقات أخرى';
+
+  @override
+  String get presetPurposePaylater => 'التحقق من حد الدفع الآجل [اسم المزود]';
+
+  @override
+  String get presetSubtextPaylater => 'للتقديم لمرة واحدة فقط';
+
+  @override
+  String get presetPurposeJob => 'التحقق من التوظيف [اسم الشركة]';
+
+  @override
+  String get presetSubtextJob => 'أرشيف فريق التوظيف والموارد البشرية';
+
+  @override
+  String get presetPurposeHrOnboarding => 'ملف تهيئة موظف جديد [اسم الشركة]';
+
+  @override
+  String get presetSubtextHrOnboarding => 'وثيقة عقد عمل داخلية';
+
+  @override
+  String get presetPurposeRental => 'التحقق من استئجار مركبة [اسم المكتب]';
+
+  @override
+  String get presetSubtextRental => 'ضمان الإيجار سارٍ حتى تاريخ الإرجاع';
+
+  @override
+  String get presetPurposeHotel => 'التحقق من حجز الإقامة [اسم الفندق]';
+
+  @override
+  String get presetSubtextHotel => 'لإثبات هوية النزيل فقط';
+
+  @override
+  String get presetPurposeTelco => 'التحقق من تسجيل شريحة SIM [المزود]';
+
+  @override
+  String get presetSubtextTelco => 'وفق لوائح الاتصالات الرسمية';
+
+  @override
+  String get presetPurposeSimReplace => 'استبدال شريحة SIM في الفرع [المزود]';
+
+  @override
+  String get presetSubtextSimReplace => 'التحقق من هوية مالك الرقم';
+
+  @override
+  String get presetPurposeKredit => 'التحقق من طلب التمويل [جهة التمويل]';
+
+  @override
+  String get presetSubtextKredit => 'خاص بملف فحص الائتمان';
+
+  @override
+  String get presetPurposeKpr => 'التحقق من طلب التمويل العقاري [المطور/البنك]';
+
+  @override
+  String get presetSubtextKpr => 'مستند استكمال طلب القرض السكني';
+
+  @override
+  String get presetPurposeInvestment =>
+      'التحقق من حساب الاستثمار [شركة الوساطة]';
+
+  @override
+  String get presetSubtextInvestment => 'اعرف عميلك لفتح حساب أموال العملاء';
+
+  @override
+  String get presetPurposeCrypto =>
+      'التحقق من هوية منصة العملات الرقمية [المنصة]';
+
+  @override
+  String get presetSubtextCrypto => 'تحقق رسمي من الهوية';
+
+  @override
+  String get presetPurposeEcommerce =>
+      'التحقق من متجر السوق الإلكتروني [اسم المتجر]';
+
+  @override
+  String get presetSubtextEcommerce => 'التحقق من البائع الرسمي';
+
+  @override
+  String get presetPurposeBpjs => 'التحقق من مطالبة منافع الضمان الاجتماعي';
+
+  @override
+  String get presetSubtextBpjs => 'تقديم مطالبة رسمية للمشترك';
+
+  @override
+  String get presetPurposeGovKelurahan =>
+      'إصدار شهادة السجل المدني [اسم المنطقة]';
+
+  @override
+  String get presetSubtextGovKelurahan => 'أرشيف الخدمة المدنية للمواطنين';
+
+  @override
+  String get presetPurposeGlobalKyc =>
+      'FOR KYC COMPLIANCE VERIFICATION ONLY [INSTITUTION]';
+
+  @override
+  String get presetSubtextGlobalKyc => 'NOT VALID FOR ANY OTHER TRANSACTION';
 }

@@ -3,6 +3,7 @@ import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../core/constants/app_colors.dart';
 import '../../core/ui/app_scroll.dart';
+import '../../core/ui/mascot_scene_box.dart';
 import '../../core/ui/tap_target.dart';
 import '../../core/models/audit_log_entry.dart';
 import '../../core/providers/app_providers.dart';
@@ -135,13 +136,23 @@ class _HistoryScreenState extends ConsumerState<HistoryScreen> {
         padding: const EdgeInsets.symmetric(vertical: 60),
         child: Column(
           children: [
-            Container(
-              padding: const EdgeInsets.all(20),
-              decoration: BoxDecoration(
-                color: AppColors.primary.withValues(alpha: 0.1),
-                shape: BoxShape.circle,
+            MascotSceneBox(
+              size: 112,
+              accentColor: AppColors.primaryLight,
+              mascot: Image.asset(
+                'assets/mascot/pose-empty.png',
+                width: 96,
+                height: 96,
+                fit: BoxFit.contain,
+                errorBuilder: (context, error, stackTrace) => Container(
+                  padding: const EdgeInsets.all(20),
+                  decoration: BoxDecoration(
+                    color: AppColors.primary.withValues(alpha: 0.1),
+                    shape: BoxShape.circle,
+                  ),
+                  child: const AppIcon('id_card', size: 48, color: AppColors.primaryLight),
+                ),
               ),
-              child: const AppIcon('id_card', size: 48, color: AppColors.primaryLight),
             ),
             const SizedBox(height: 20),
             Text(
@@ -164,9 +175,27 @@ class _HistoryScreenState extends ConsumerState<HistoryScreen> {
     return Center(
       child: Padding(
         padding: const EdgeInsets.symmetric(vertical: 40),
-        child: Text(
-          l10n.noHistoryFound,
-          style: TextStyle(color: AppColors.muted(context), fontSize: 13),
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            MascotSceneBox(
+              size: 96,
+              accentColor: AppColors.primaryLight,
+              mascot: Image.asset(
+                'assets/mascot/pose-searching.png',
+                width: 82,
+                height: 82,
+                fit: BoxFit.contain,
+                errorBuilder: (context, error, stackTrace) =>
+                    const SizedBox.shrink(),
+              ),
+            ),
+            const SizedBox(height: 12),
+            Text(
+              l10n.noHistoryFound,
+              style: TextStyle(color: AppColors.muted(context), fontSize: 13),
+            ),
+          ],
         ),
       ),
     );

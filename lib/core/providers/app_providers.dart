@@ -197,10 +197,14 @@ class WatermarkConfigNotifier extends Notifier<WatermarkConfig> {
     await _persist();
   }
 
-  Future<void> applyPreset(WatermarkPreset preset) async {
+  Future<void> applyPreset(
+    WatermarkPreset preset, {
+    String? purposeOverride,
+    String? subtextOverride,
+  }) async {
     state = state.copyWith(
-      purpose: preset.samplePurpose,
-      customSubtext: preset.subtext,
+      purpose: purposeOverride ?? preset.samplePurpose,
+      customSubtext: subtextOverride ?? preset.subtext,
       pattern: preset.defaultPattern,
       colorOption: preset.defaultColor,
     );

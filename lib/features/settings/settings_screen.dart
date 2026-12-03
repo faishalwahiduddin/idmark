@@ -373,43 +373,12 @@ class SettingsScreen extends ConsumerWidget {
                   _buildAboutRow(context, l10n.identity, 'id.faishal.idmark'),
                   const Divider(height: 24),
                   _buildAboutRow(context, l10n.appCompliance, 'UU No. 27/2022 (PDP)'),
-                  const Divider(height: 24),
-                  Row(
-                    mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                    children: [
-                      Text(
-                        l10n.licenseUsageTitle,
-                        style: TextStyle(fontSize: 13, fontWeight: FontWeight.bold, color: AppColors.title(context)),
-                      ),
-                      Container(
-                        padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
-                        decoration: BoxDecoration(
-                          color: AppColors.accent.withValues(alpha: 0.15),
-                          borderRadius: BorderRadius.circular(8),
-                          border: Border.all(color: AppColors.accent.withValues(alpha: 0.3)),
-                        ),
-                        child: Text(
-                          l10n.licenseUsageBadgeText,
-                          // Emerald 500 on the 15% tint is ~2:1 in light mode;
-                          // use the theme-aware emerald that keeps 4.5:1.
-                          style: TextStyle(
-                            fontSize: 11,
-                            fontWeight: FontWeight.bold,
-                            color: AppColors.accentOnTint(context),
-                          ),
-                        ),
-                      ),
-                    ],
-                  ),
-                  const SizedBox(height: 6),
-                  Text(
-                    l10n.licenseUsageNotice,
-                    style: TextStyle(fontSize: 12, color: AppColors.muted(context), height: 1.4),
-                  ),
                 ],
               ),
             ),
           ),
+          const SizedBox(height: 10),
+          const UsageLicenseCard(),
           const SizedBox(height: 10),
           CommercialContactCards(appName: kAppBrandName),
           const SizedBox(height: 8),

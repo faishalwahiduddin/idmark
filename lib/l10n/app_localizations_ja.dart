@@ -1305,4 +1305,113 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get exportFormatSessionNote => '今回の書き出しに適用されます。既定の形式は設定で変更できます。';
+
+  @override
+  String get presetPurposeBank => '銀行口座開設の本人確認 [銀行名]';
+
+  @override
+  String get presetSubtextBank => '新規口座開設手続き専用';
+
+  @override
+  String get presetPurposeBankUpdate => '銀行顧客情報の更新確認 [銀行名]';
+
+  @override
+  String get presetSubtextBankUpdate => '支店内部確認用書類';
+
+  @override
+  String get presetPurposeFintech => '公式ローン審査の本人確認 [サービス名]';
+
+  @override
+  String get presetSubtextFintech => '他のアプリ・用途への転用禁止';
+
+  @override
+  String get presetPurposePaylater => '後払い利用枠の本人確認 [提供会社名]';
+
+  @override
+  String get presetSubtextPaylater => '1回の申請に限り有効';
+
+  @override
+  String get presetPurposeJob => '採用選考の本人確認 [企業名]';
+
+  @override
+  String get presetSubtextJob => '人事採用チーム保管用';
+
+  @override
+  String get presetPurposeHrOnboarding => '新入社員オンボーディング書類 [企業名]';
+
+  @override
+  String get presetSubtextHrOnboarding => '社内雇用契約手続き用';
+
+  @override
+  String get presetPurposeRental => 'レンタカー・車両貸出確認 [店舗名]';
+
+  @override
+  String get presetSubtextRental => '返却日まで保証書類として有効';
+
+  @override
+  String get presetPurposeHotel => '宿泊予約の本人確認 [ホテル名]';
+
+  @override
+  String get presetSubtextHotel => '宿泊者本人確認のみに使用';
+
+  @override
+  String get presetPurposeTelco => 'SIMカード登録の本人確認 [通信会社]';
+
+  @override
+  String get presetSubtextTelco => '電気通信事業法に基づく確認用';
+
+  @override
+  String get presetPurposeSimReplace => '店舗でのSIMカード再発行 [通信会社]';
+
+  @override
+  String get presetSubtextSimReplace => '契約者名義の本人確認';
+
+  @override
+  String get presetPurposeKredit => 'クレジット・リース審査確認 [信販会社]';
+
+  @override
+  String get presetSubtextKredit => '与信審査書類専用';
+
+  @override
+  String get presetPurposeKpr => '住宅ローン審査書類の確認 [銀行/不動産]';
+
+  @override
+  String get presetSubtextKpr => '住宅ローン申込補足資料';
+
+  @override
+  String get presetPurposeInvestment => '証券投資口座の本人確認 [証券会社]';
+
+  @override
+  String get presetSubtextInvestment => '顧客資金口座開設KYC用';
+
+  @override
+  String get presetPurposeCrypto => '暗号資産取引所KYC本人確認 [取引所名]';
+
+  @override
+  String get presetSubtextCrypto => '公式本人確認手続き用';
+
+  @override
+  String get presetPurposeEcommerce => 'マーケットプレイス出店者確認 [店舗名]';
+
+  @override
+  String get presetSubtextEcommerce => '公式出品者本人確認';
+
+  @override
+  String get presetPurposeBpjs => '社会保険給付請求の本人確認';
+
+  @override
+  String get presetSubtextBpjs => '加入者公式請求手続き用';
+
+  @override
+  String get presetPurposeGovKelurahan => '自治体住民証明書類の手続き [地域名]';
+
+  @override
+  String get presetSubtextGovKelurahan => '行政窓口保管用';
+
+  @override
+  String get presetPurposeGlobalKyc =>
+      'FOR KYC COMPLIANCE VERIFICATION ONLY [INSTITUTION]';
+
+  @override
+  String get presetSubtextGlobalKyc => 'NOT VALID FOR ANY OTHER TRANSACTION';
 }

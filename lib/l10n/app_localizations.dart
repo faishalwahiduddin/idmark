@@ -2533,6 +2533,222 @@ abstract class AppLocalizations {
   /// In id, this message translates to:
   /// **'Berlaku untuk ekspor ini. Format bawaan diatur di Pengaturan.'**
   String get exportFormatSessionNote;
+
+  /// No description provided for @presetPurposeBank.
+  ///
+  /// In id, this message translates to:
+  /// **'VERIFIKASI REKENING BANK [NAMA BANK]'**
+  String get presetPurposeBank;
+
+  /// No description provided for @presetSubtextBank.
+  ///
+  /// In id, this message translates to:
+  /// **'KHUSUS PEMBUKAAN REKENING BARU'**
+  String get presetSubtextBank;
+
+  /// No description provided for @presetPurposeBankUpdate.
+  ///
+  /// In id, this message translates to:
+  /// **'PENGKINIAN DATA NASABAH BANK [NAMA BANK]'**
+  String get presetPurposeBankUpdate;
+
+  /// No description provided for @presetSubtextBankUpdate.
+  ///
+  /// In id, this message translates to:
+  /// **'DOKUMEN VERIFIKASI INTERNAL CABANG'**
+  String get presetSubtextBankUpdate;
+
+  /// No description provided for @presetPurposeFintech.
+  ///
+  /// In id, this message translates to:
+  /// **'VERIFIKASI PINJAMAN RESMI [NAMA FINTECH]'**
+  String get presetPurposeFintech;
+
+  /// No description provided for @presetSubtextFintech.
+  ///
+  /// In id, this message translates to:
+  /// **'DILARANG UNTUK APLIKASI LAIN'**
+  String get presetSubtextFintech;
+
+  /// No description provided for @presetPurposePaylater.
+  ///
+  /// In id, this message translates to:
+  /// **'VERIFIKASI LIMIT PAYLATER [NAMA PROVIDER]'**
+  String get presetPurposePaylater;
+
+  /// No description provided for @presetSubtextPaylater.
+  ///
+  /// In id, this message translates to:
+  /// **'HANYA UNTUK SATU KALI PENGAJUAN'**
+  String get presetSubtextPaylater;
+
+  /// No description provided for @presetPurposeJob.
+  ///
+  /// In id, this message translates to:
+  /// **'VERIFIKASI REKRUTMEN PT [NAMA PERUSAHAAN]'**
+  String get presetPurposeJob;
+
+  /// No description provided for @presetSubtextJob.
+  ///
+  /// In id, this message translates to:
+  /// **'ARSIP TIM REKRUTMEN HRD'**
+  String get presetSubtextJob;
+
+  /// No description provided for @presetPurposeHrOnboarding.
+  ///
+  /// In id, this message translates to:
+  /// **'BERKAS ONBOARDING KARYAWAN PT [NAMA PT]'**
+  String get presetPurposeHrOnboarding;
+
+  /// No description provided for @presetSubtextHrOnboarding.
+  ///
+  /// In id, this message translates to:
+  /// **'DOKUMEN KONTRAK KERJA INTERNAL'**
+  String get presetSubtextHrOnboarding;
+
+  /// No description provided for @presetPurposeRental.
+  ///
+  /// In id, this message translates to:
+  /// **'VERIFIKASI SEWA KENDARAAN [RENTAL XYZ]'**
+  String get presetPurposeRental;
+
+  /// No description provided for @presetSubtextRental.
+  ///
+  /// In id, this message translates to:
+  /// **'JAMINAN SEWA BERLAKU S.D. TANGGAL KEMBALI'**
+  String get presetSubtextRental;
+
+  /// No description provided for @presetPurposeHotel.
+  ///
+  /// In id, this message translates to:
+  /// **'VERIFIKASI RESERVASI MENGINAP [NAMA HOTEL]'**
+  String get presetPurposeHotel;
+
+  /// No description provided for @presetSubtextHotel.
+  ///
+  /// In id, this message translates to:
+  /// **'HANYA UNTUK BUKTI IDENTITAS TAMU'**
+  String get presetSubtextHotel;
+
+  /// No description provided for @presetPurposeTelco.
+  ///
+  /// In id, this message translates to:
+  /// **'VERIFIKASI REGISTRASI SIM [PROVIDER]'**
+  String get presetPurposeTelco;
+
+  /// No description provided for @presetSubtextTelco.
+  ///
+  /// In id, this message translates to:
+  /// **'SESUAI ATURAN KOMINFO REPUBLIK INDONESIA'**
+  String get presetSubtextTelco;
+
+  /// No description provided for @presetPurposeSimReplace.
+  ///
+  /// In id, this message translates to:
+  /// **'PENGGANTIAN KARTU SIM GERAI [PROVIDER]'**
+  String get presetPurposeSimReplace;
+
+  /// No description provided for @presetSubtextSimReplace.
+  ///
+  /// In id, this message translates to:
+  /// **'VALIDASI IDENTITAS PEMILIK NOMOR'**
+  String get presetSubtextSimReplace;
+
+  /// No description provided for @presetPurposeKredit.
+  ///
+  /// In id, this message translates to:
+  /// **'VERIFIKASI PENGAJUAN KREDIT [LEASING ABC]'**
+  String get presetPurposeKredit;
+
+  /// No description provided for @presetSubtextKredit.
+  ///
+  /// In id, this message translates to:
+  /// **'KHUSUS BERKAS SURVEY KREDIT'**
+  String get presetSubtextKredit;
+
+  /// No description provided for @presetPurposeKpr.
+  ///
+  /// In id, this message translates to:
+  /// **'VERIFIKASI BERKAS PENGAJUAN KPR [DEVELOPER/BANK]'**
+  String get presetPurposeKpr;
+
+  /// No description provided for @presetSubtextKpr.
+  ///
+  /// In id, this message translates to:
+  /// **'DOKUMEN KELENGKAPAN APLIKASI KREDIT RUMAH'**
+  String get presetSubtextKpr;
+
+  /// No description provided for @presetPurposeInvestment.
+  ///
+  /// In id, this message translates to:
+  /// **'VERIFIKASI AKUN INVESTASI [SEKURITAS ABC]'**
+  String get presetPurposeInvestment;
+
+  /// No description provided for @presetSubtextInvestment.
+  ///
+  /// In id, this message translates to:
+  /// **'KYC PEMBUKAAN REKENING DANA NASABAH (RDN)'**
+  String get presetSubtextInvestment;
+
+  /// No description provided for @presetPurposeCrypto.
+  ///
+  /// In id, this message translates to:
+  /// **'VERIFIKASI KYC EXCHANGE KRIPTO [NAMA PLATFORM]'**
+  String get presetPurposeCrypto;
+
+  /// No description provided for @presetSubtextCrypto.
+  ///
+  /// In id, this message translates to:
+  /// **'VALIDASI IDENTITAS RESMI BAPPEBTI'**
+  String get presetSubtextCrypto;
+
+  /// No description provided for @presetPurposeEcommerce.
+  ///
+  /// In id, this message translates to:
+  /// **'VERIFIKASI TOKO [NAMA TOKO] MARKETPLACE'**
+  String get presetPurposeEcommerce;
+
+  /// No description provided for @presetSubtextEcommerce.
+  ///
+  /// In id, this message translates to:
+  /// **'VERIFIKASI PENJUAL RESMI'**
+  String get presetSubtextEcommerce;
+
+  /// No description provided for @presetPurposeBpjs.
+  ///
+  /// In id, this message translates to:
+  /// **'VERIFIKASI KLAIM MANFAAT BPJS KETENAGAKERJAAN'**
+  String get presetPurposeBpjs;
+
+  /// No description provided for @presetSubtextBpjs.
+  ///
+  /// In id, this message translates to:
+  /// **'PENGAJUAN KLAIM RESMI PESERTA'**
+  String get presetSubtextBpjs;
+
+  /// No description provided for @presetPurposeGovKelurahan.
+  ///
+  /// In id, this message translates to:
+  /// **'PENGURUSAN SURAT KETERANGAN KELURAHAN [NAMA DAERAH]'**
+  String get presetPurposeGovKelurahan;
+
+  /// No description provided for @presetSubtextGovKelurahan.
+  ///
+  /// In id, this message translates to:
+  /// **'ARSIP PELAYANAN WARGA NEGARA'**
+  String get presetSubtextGovKelurahan;
+
+  /// No description provided for @presetPurposeGlobalKyc.
+  ///
+  /// In id, this message translates to:
+  /// **'FOR KYC COMPLIANCE VERIFICATION ONLY [INSTITUTION]'**
+  String get presetPurposeGlobalKyc;
+
+  /// No description provided for @presetSubtextGlobalKyc.
+  ///
+  /// In id, this message translates to:
+  /// **'NOT VALID FOR ANY OTHER TRANSACTION'**
+  String get presetSubtextGlobalKyc;
 }
 
 class _AppLocalizationsDelegate

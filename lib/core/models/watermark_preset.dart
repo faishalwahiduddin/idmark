@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../../l10n/app_localizations.dart';
 import '../utils/app_timezone.dart';
 import '../utils/validators.dart';
 import 'watermark_config.dart';
@@ -25,6 +26,56 @@ class WatermarkPreset {
     this.defaultColor = WatermarkColorOption.red,
     this.isCustom = false,
   });
+
+  String localizedSamplePurpose(AppLocalizations l10n) {
+    if (isCustom) return samplePurpose;
+    return switch (id) {
+      'bank' => l10n.presetPurposeBank,
+      'bank_update' => l10n.presetPurposeBankUpdate,
+      'fintech' => l10n.presetPurposeFintech,
+      'paylater' => l10n.presetPurposePaylater,
+      'job' => l10n.presetPurposeJob,
+      'hr_onboarding' => l10n.presetPurposeHrOnboarding,
+      'rental' => l10n.presetPurposeRental,
+      'hotel_stay' => l10n.presetPurposeHotel,
+      'telco' => l10n.presetPurposeTelco,
+      'sim_replace' => l10n.presetPurposeSimReplace,
+      'kredit' => l10n.presetPurposeKredit,
+      'kpr' => l10n.presetPurposeKpr,
+      'investment' => l10n.presetPurposeInvestment,
+      'crypto' => l10n.presetPurposeCrypto,
+      'ecommerce' => l10n.presetPurposeEcommerce,
+      'bpjs' => l10n.presetPurposeBpjs,
+      'gov_kelurahan' => l10n.presetPurposeGovKelurahan,
+      'global_kyc' => l10n.presetPurposeGlobalKyc,
+      _ => samplePurpose,
+    };
+  }
+
+  String localizedSubtext(AppLocalizations l10n) {
+    if (isCustom) return subtext;
+    return switch (id) {
+      'bank' => l10n.presetSubtextBank,
+      'bank_update' => l10n.presetSubtextBankUpdate,
+      'fintech' => l10n.presetSubtextFintech,
+      'paylater' => l10n.presetSubtextPaylater,
+      'job' => l10n.presetSubtextJob,
+      'hr_onboarding' => l10n.presetSubtextHrOnboarding,
+      'rental' => l10n.presetSubtextRental,
+      'hotel_stay' => l10n.presetSubtextHotel,
+      'telco' => l10n.presetSubtextTelco,
+      'sim_replace' => l10n.presetSubtextSimReplace,
+      'kredit' => l10n.presetSubtextKredit,
+      'kpr' => l10n.presetSubtextKpr,
+      'investment' => l10n.presetSubtextInvestment,
+      'crypto' => l10n.presetSubtextCrypto,
+      'ecommerce' => l10n.presetSubtextEcommerce,
+      'bpjs' => l10n.presetSubtextBpjs,
+      'gov_kelurahan' => l10n.presetSubtextGovKelurahan,
+      'global_kyc' => l10n.presetSubtextGlobalKyc,
+      _ => subtext,
+    };
+  }
 
   /// Enforces §VAL validation
   List<String> validate() {

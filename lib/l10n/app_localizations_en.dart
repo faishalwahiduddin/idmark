@@ -1402,4 +1402,125 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get exportFormatSessionNote =>
       'Applies to this export. The default format is set in Settings.';
+
+  @override
+  String get presetPurposeBank => 'BANK ACCOUNT VERIFICATION [BANK NAME]';
+
+  @override
+  String get presetSubtextBank => 'ONLY FOR NEW ACCOUNT OPENING';
+
+  @override
+  String get presetPurposeBankUpdate => 'BANK CUSTOMER DATA UPDATE [BANK NAME]';
+
+  @override
+  String get presetSubtextBankUpdate => 'INTERNAL BRANCH VERIFICATION DOCUMENT';
+
+  @override
+  String get presetPurposeFintech =>
+      'OFFICIAL LOAN VERIFICATION [FINTECH NAME]';
+
+  @override
+  String get presetSubtextFintech => 'NOT VALID FOR OTHER APPLICATIONS';
+
+  @override
+  String get presetPurposePaylater =>
+      'PAYLATER LIMIT VERIFICATION [PROVIDER NAME]';
+
+  @override
+  String get presetSubtextPaylater => 'VALID FOR ONE-TIME SUBMISSION ONLY';
+
+  @override
+  String get presetPurposeJob => 'RECRUITMENT VERIFICATION [COMPANY NAME]';
+
+  @override
+  String get presetSubtextJob => 'HR RECRUITMENT TEAM ARCHIVE';
+
+  @override
+  String get presetPurposeHrOnboarding =>
+      'EMPLOYEE ONBOARDING FILE [COMPANY NAME]';
+
+  @override
+  String get presetSubtextHrOnboarding =>
+      'INTERNAL EMPLOYMENT CONTRACT DOCUMENT';
+
+  @override
+  String get presetPurposeRental => 'VEHICLE RENTAL VERIFICATION [RENTAL NAME]';
+
+  @override
+  String get presetSubtextRental => 'RENTAL DEPOSIT VALID UNTIL RETURN DATE';
+
+  @override
+  String get presetPurposeHotel => 'HOTEL CHECK-IN RESERVATION [HOTEL NAME]';
+
+  @override
+  String get presetSubtextHotel => 'FOR GUEST IDENTITY VERIFICATION ONLY';
+
+  @override
+  String get presetPurposeTelco =>
+      'SIM CARD REGISTRATION VERIFICATION [PROVIDER]';
+
+  @override
+  String get presetSubtextTelco => 'FOR TELECOM REGULATORY COMPLIANCE ONLY';
+
+  @override
+  String get presetPurposeSimReplace =>
+      'SIM CARD REPLACEMENT AT STORE [PROVIDER]';
+
+  @override
+  String get presetSubtextSimReplace => 'NUMBER OWNER IDENTITY VALIDATION';
+
+  @override
+  String get presetPurposeKredit =>
+      'FINANCING APPLICATION VERIFICATION [LENDER]';
+
+  @override
+  String get presetSubtextKredit => 'ONLY FOR CREDIT SURVEY FILE';
+
+  @override
+  String get presetPurposeKpr =>
+      'MORTGAGE APPLICATION VERIFICATION [DEVELOPER/BANK]';
+
+  @override
+  String get presetSubtextKpr => 'HOME LOAN APPLICATION SUPPORTING DOCUMENT';
+
+  @override
+  String get presetPurposeInvestment =>
+      'INVESTMENT ACCOUNT VERIFICATION [BROKERAGE]';
+
+  @override
+  String get presetSubtextInvestment => 'KYC FOR CLIENT FUND ACCOUNT OPENING';
+
+  @override
+  String get presetPurposeCrypto =>
+      'CRYPTO EXCHANGE KYC VERIFICATION [PLATFORM]';
+
+  @override
+  String get presetSubtextCrypto => 'OFFICIAL IDENTITY VALIDATION';
+
+  @override
+  String get presetPurposeEcommerce =>
+      'MARKETPLACE MERCHANT VERIFICATION [STORE NAME]';
+
+  @override
+  String get presetSubtextEcommerce => 'OFFICIAL SELLER VERIFICATION';
+
+  @override
+  String get presetPurposeBpjs => 'SOCIAL SECURITY BENEFIT CLAIM VERIFICATION';
+
+  @override
+  String get presetSubtextBpjs => 'OFFICIAL MEMBER CLAIM SUBMISSION';
+
+  @override
+  String get presetPurposeGovKelurahan =>
+      'CIVIL REGISTRY CERTIFICATE [DISTRICT NAME]';
+
+  @override
+  String get presetSubtextGovKelurahan => 'PUBLIC SERVICE ARCHIVE';
+
+  @override
+  String get presetPurposeGlobalKyc =>
+      'FOR KYC COMPLIANCE VERIFICATION ONLY [INSTITUTION]';
+
+  @override
+  String get presetSubtextGlobalKyc => 'NOT VALID FOR ANY OTHER TRANSACTION';
 }

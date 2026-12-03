@@ -1300,4 +1300,113 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get exportFormatSessionNote => '仅适用于本次导出。默认格式在设置中更改。';
+
+  @override
+  String get presetPurposeBank => '银行开户核验 [银行名称]';
+
+  @override
+  String get presetSubtextBank => '仅限新开户使用';
+
+  @override
+  String get presetPurposeBankUpdate => '银行客户信息更新 [银行名称]';
+
+  @override
+  String get presetSubtextBankUpdate => '网点内部核验文件';
+
+  @override
+  String get presetPurposeFintech => '持牌借贷官方核验 [平台名称]';
+
+  @override
+  String get presetSubtextFintech => '禁止用于其他应用';
+
+  @override
+  String get presetPurposePaylater => '先享后付额度核验 [机构名称]';
+
+  @override
+  String get presetSubtextPaylater => '仅限单次申请有效';
+
+  @override
+  String get presetPurposeJob => '招聘录用核验 [公司名称]';
+
+  @override
+  String get presetSubtextJob => '人力资源招聘团队归档';
+
+  @override
+  String get presetPurposeHrOnboarding => '新员工入职核验文件 [公司名称]';
+
+  @override
+  String get presetSubtextHrOnboarding => '内部劳动合同归档文件';
+
+  @override
+  String get presetPurposeRental => '车辆租赁核验 [租车行名称]';
+
+  @override
+  String get presetSubtextRental => '租赁担保有效期至还车日';
+
+  @override
+  String get presetPurposeHotel => '酒店入住预订核验 [酒店名称]';
+
+  @override
+  String get presetSubtextHotel => '仅用于住客身份核验';
+
+  @override
+  String get presetPurposeTelco => 'SIM卡实名登记核验 [运营商]';
+
+  @override
+  String get presetSubtextTelco => '依据电信主管部门规定使用';
+
+  @override
+  String get presetPurposeSimReplace => '营业厅补换SIM卡核验 [运营商]';
+
+  @override
+  String get presetSubtextSimReplace => '号码持有人身份验证';
+
+  @override
+  String get presetPurposeKredit => '融资租赁申请核验 [机构名称]';
+
+  @override
+  String get presetSubtextKredit => '仅限信贷调查档案使用';
+
+  @override
+  String get presetPurposeKpr => '住房按揭贷款申请核验 [开发商/银行]';
+
+  @override
+  String get presetSubtextKpr => '房贷申请补充证明文件';
+
+  @override
+  String get presetPurposeInvestment => '证券投资账户核验 [券商名称]';
+
+  @override
+  String get presetSubtextInvestment => '客户资金账户开户KYC';
+
+  @override
+  String get presetPurposeCrypto => '加密交易所KYC身份核验 [平台名称]';
+
+  @override
+  String get presetSubtextCrypto => '官方实名身份核验';
+
+  @override
+  String get presetPurposeEcommerce => '电商平台商家核验 [店铺名称]';
+
+  @override
+  String get presetSubtextEcommerce => '官方卖家身份核验';
+
+  @override
+  String get presetPurposeBpjs => '社保福利理赔核验';
+
+  @override
+  String get presetSubtextBpjs => '参保人官方理赔申请';
+
+  @override
+  String get presetPurposeGovKelurahan => '基层政务证明办理 [地区名称]';
+
+  @override
+  String get presetSubtextGovKelurahan => '政务服务归档专用';
+
+  @override
+  String get presetPurposeGlobalKyc =>
+      'FOR KYC COMPLIANCE VERIFICATION ONLY [INSTITUTION]';
+
+  @override
+  String get presetSubtextGlobalKyc => 'NOT VALID FOR ANY OTHER TRANSACTION';
 }
