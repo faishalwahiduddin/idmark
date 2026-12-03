@@ -1,0 +1,26 @@
+{
+  "app_slug": "idmark",
+  "captured_at": "2026-12-03T11:31:40+07:00",
+  "version_name": "1.6.4",
+  "version_code": 37,
+  "git_commit": "412f68bf40034eafe73cbb5962e376e885081358",
+  "content_hash": "sha256:09723f859983446659f56711d6ef35106a4bfe5111d5df036dfa0c7bb9268def",
+  "template_hash": "sha256:77a2e024c9e2aa622d99c756238eb12d2bfd7e58eca94cfd0b48d53fa7e184ad",
+  "platforms": [
+    "android",
+    "tablet7",
+    "tablet10"
+  ],
+  "locales": [
+    "id",
+    "en-US",
+    "ar",
+    "ja-JP",
+    "zh-CN",
+    "es-ES"
+  ],
+  "audit_flags": 0,
+  "permission_dialogs_found": 0,
+  "locale_mismatches_found": 0,
+  "mode": "renderer"
+}
