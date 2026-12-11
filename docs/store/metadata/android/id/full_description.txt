@@ -20,5 +20,3 @@ Situs watermark online meminta kamu mengunggah foto KTP ke server mereka. IDMark
 Catatan: IDMark membantu mencegah penyalahgunaan salinan dokumen. Aplikasi ini tidak memeriksa keaslian KTP.
 
 Lindungi foto KTP-mu sebelum kamu kirim lagi.
-
-Bagian dari keluarga aplikasi faishal.id.

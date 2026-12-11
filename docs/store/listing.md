@@ -45,8 +45,6 @@ Catatan: IDMark membantu mencegah penyalahgunaan salinan dokumen. Aplikasi ini t
 
 Lindungi foto KTP-mu sebelum kamu kirim lagi.
 
-Bagian dari keluarga aplikasi faishal.id.
-
 </details>
 
 **Release notes** — versionCode 3 (58/500)
@@ -104,8 +102,6 @@ Note: IDMark helps prevent misuse of document copies. It does not check whether 
 
 Protect the next ID photo you send.
 
-Part of the faishal.id app family.
-
 </details>
 
 **Release notes** — versionCode 3 (67/500)
@@ -162,8 +158,6 @@ Part of the faishal.id app family.
 ملاحظة: يساعد IDMark على منع إساءة استخدام نسخ المستندات، لكنه لا يتحقق من أصالة الهوية.
 
 احمِ صورة هويتك القادمة قبل إرسالها.
-
-جزء من مجموعة تطبيقات faishal.id.
 
 </details>
 
@@ -340,8 +334,6 @@ Ojo: IDMark ayuda a evitar el mal uso de las copias. No comprueba si un document
 
 Protege la próxima foto de tu DNI que envíes.
 
-Parte de la familia de apps faishal.id.
-
 </details>
 
 **Release notes** — versionCode 3 (51/500)
@@ -358,4 +350,3 @@ Parte de la familia de apps faishal.id.
 2. **Presets** — Ready-made templates
 3. **History** — Saved stamped results
 4. **On-device** — Nothing uploaded
-

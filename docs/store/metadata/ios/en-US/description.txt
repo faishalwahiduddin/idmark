@@ -21,5 +21,3 @@ Online tools make you upload your ID to their server. IDMark does all the work o
 Note: IDMark helps prevent misuse of document copies. It does not check whether an ID is genuine.
 
 Protect the next ID photo you send.
-
-Part of the faishal.id app family.

@@ -21,5 +21,3 @@ Esas webs te hacen subir tu DNI a su servidor. IDMark lo hace todo en tu móvil 
 Ojo: IDMark ayuda a evitar el mal uso de las copias. No comprueba si un documento es auténtico.
 
 Protege la próxima foto de tu DNI que envíes.
-
-Parte de la familia de apps faishal.id.
