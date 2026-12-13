@@ -45,6 +45,8 @@ Catatan: IDMark membantu mencegah penyalahgunaan salinan dokumen. Aplikasi ini t
 
 Lindungi foto KTP-mu sebelum kamu kirim lagi.
 
+Dikembangkan oleh faishal.id.
+
 </details>
 
 **Release notes** — versionCode 3 (58/500)
@@ -101,6 +103,8 @@ Online tools make you upload your ID to their server. IDMark does all the work o
 Note: IDMark helps prevent misuse of document copies. It does not check whether an ID is genuine.
 
 Protect the next ID photo you send.
+
+Developed by faishal.id.
 
 </details>
 
@@ -159,6 +163,8 @@ Protect the next ID photo you send.
 
 احمِ صورة هويتك القادمة قبل إرسالها.
 
+من تطوير faishal.id.
+
 </details>
 
 **Release notes** — versionCode 3 (39/500)
@@ -216,7 +222,7 @@ IDMarkでできること
 
 次に身分証の写真を送るときは、IDMarkで守ってから送りましょう。
 
-faishal.id アプリファミリーの一つです。
+開発元：faishal.id
 
 </details>
 
@@ -275,7 +281,7 @@ IDMark 能做什么：
 
 下次发送证件照之前，先用 IDMark 加上水印吧。
 
-faishal.id 应用家族成员之一。
+由 faishal.id 开发。
 
 </details>
 
@@ -333,6 +339,8 @@ Esas webs te hacen subir tu DNI a su servidor. IDMark lo hace todo en tu móvil 
 Ojo: IDMark ayuda a evitar el mal uso de las copias. No comprueba si un documento es auténtico.
 
 Protege la próxima foto de tu DNI que envíes.
+
+Desarrollado por faishal.id.
 
 </details>
 

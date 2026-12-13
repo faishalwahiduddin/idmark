@@ -22,4 +22,4 @@ IDMark 能做什么：
 
 下次发送证件照之前，先用 IDMark 加上水印吧。
 
-faishal.id 应用家族成员之一。
+由 faishal.id 开发。
