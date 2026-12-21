@@ -81,6 +81,15 @@ class AppLocalizationsAr extends AppLocalizations {
   String get localeSpanish => 'الإسبانية';
 
   @override
+  String get localeGerman => 'الألمانية';
+
+  @override
+  String get localeFrench => 'الفرنسية';
+
+  @override
+  String get localePolish => 'البولندية';
+
+  @override
   String get about => 'حول';
 
   @override
@@ -99,7 +108,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get reset => 'إعادة تعيين';
 
   @override
-  String get kominfoGuide => 'دليل كومينفو';
+  String get kominfoGuide => 'دليل أمان الهوية';
 
   @override
   String get history => 'سجل التدقيق';
@@ -237,7 +246,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get configResetKominfo =>
-      'تمت استعادة التهيئة إلى معايير كومينفو الموصى بها.';
+      'تمت استعادة الإعدادات إلى المعايير الموصى بها.';
 
   @override
   String get bannerUuPdp =>
@@ -423,7 +432,11 @@ class AppLocalizationsAr extends AppLocalizations {
       count,
       locale: localeName,
       other: 'العلامة المائية نشطة ($count حجب)',
+      many: 'العلامة المائية نشطة ($count حجبًا)',
+      few: 'العلامة المائية نشطة ($count حجب)',
+      two: 'العلامة المائية نشطة (حجبان)',
       one: 'العلامة المائية نشطة (حجب واحد)',
+      zero: 'العلامة المائية نشطة (بدون حجب)',
     );
     return '$_temp0';
   }
@@ -492,7 +505,11 @@ class AppLocalizationsAr extends AppLocalizations {
       count,
       locale: localeName,
       other: '$count حجب',
+      many: '$count حجبًا',
+      few: '$count حجب',
+      two: 'حجبان',
       one: 'حجب واحد',
+      zero: '0 حجب',
     );
     return '$_temp0';
   }
@@ -617,7 +634,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get protectDigitalIdDesc =>
-      'تتطلب وزارة الاتصالات وقانون حماية البيانات رقم 27/2022 توخي الحذر عند مشاركة صور بطاقة الهوية لمنع استخدامها كضمان لقروض احتيالية أو فتح حسابات وهمية.';
+      'تتطلب لوائح حماية البيانات وأفضل ممارسات الخصوصية توخي الحذر عند مشاركة صور بطاقة الهوية لمنع استخدامها كضمان لقروض احتيالية أو فتح حسابات وهمية.';
 
   @override
   String get safeSharingChecklist =>
@@ -921,7 +938,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get patternDiagonalBandDesc =>
-      'خط مائل عريض واحد يعبر وسط المستند (موصى به من كومينفو)';
+      'خط مائل عريض واحد يعبر وسط المستند (موصى به)';
 
   @override
   String get patternRepeatedGrid => 'شبكة متكررة';
@@ -1081,7 +1098,11 @@ class AppLocalizationsAr extends AppLocalizations {
       count,
       locale: localeName,
       other: '$count منطقة',
+      many: '$count منطقة',
+      few: '$count مناطق',
+      two: 'منطقتان',
       one: 'منطقة واحدة',
+      zero: '0 مناطق',
     );
     return '$_temp0';
   }
@@ -1124,7 +1145,11 @@ class AppLocalizationsAr extends AppLocalizations {
       count,
       locale: localeName,
       other: '✂️ حجب دائم: $count منطقة مغطاة',
+      many: '✂️ حجب دائم: $count منطقة مغطاة',
+      few: '✂️ حجب دائم: $count مناطق مغطاة',
+      two: '✂️ حجب دائم: منطقتان مغطاتان',
       one: '✂️ حجب دائم: منطقة واحدة مغطاة',
+      zero: '✂️ حجب دائم: بدون مناطق مغطاة',
     );
     return '$_temp0';
   }
@@ -1180,8 +1205,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get pdfHeader => 'IDMARK — مستند هوية بعلامة مائية';
 
   @override
-  String get pdfComplianceNote =>
-      'وفق مبادئ حماية البيانات الشخصية (القانون رقم 27/2022)';
+  String get pdfComplianceNote => 'وفق مبادئ ومعايير حماية البيانات الشخصية';
 
   @override
   String get pdfOnDevice => '100% على الجهاز';
@@ -1212,7 +1236,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get presetBankUpdate => 'تحديث بيانات عميل البنك';
 
   @override
-  String get presetFintech => 'تمويل تقني مرخّص من OJK';
+  String get presetFintech => 'تمويل تقني مرخّص';
 
   @override
   String get presetPaylater => 'تفعيل الدفع الآجل / بطاقة الائتمان';
@@ -1242,16 +1266,16 @@ class AppLocalizationsAr extends AppLocalizations {
   String get presetKpr => 'طلب رهن عقاري';
 
   @override
-  String get presetInvestment => 'حساب أوراق مالية في بورصة IDX';
+  String get presetInvestment => 'حساب وساطة أوراق مالية';
 
   @override
-  String get presetCrypto => 'التحقق من حساب العملات المشفرة (بابيبتي)';
+  String get presetCrypto => 'التحقق من حساب العملات الرقمية';
 
   @override
   String get presetEcommerce => 'التحقق من تاجر السوق الإلكتروني';
 
   @override
-  String get presetBpjs => 'مطالبة بمستحقات BPJS';
+  String get presetBpjs => 'مطالبة بمستحقات الضمان الاجتماعي';
 
   @override
   String get presetGovKelurahan => 'إدارة السجلات المدنية';

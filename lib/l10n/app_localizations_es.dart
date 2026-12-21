@@ -81,6 +81,15 @@ class AppLocalizationsEs extends AppLocalizations {
   String get localeSpanish => 'Castellano';
 
   @override
+  String get localeGerman => 'Alemán';
+
+  @override
+  String get localeFrench => 'Francés';
+
+  @override
+  String get localePolish => 'Polaco';
+
+  @override
   String get about => 'Acerca de';
 
   @override
@@ -99,7 +108,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get reset => 'Restablecer';
 
   @override
-  String get kominfoGuide => 'Guía Kominfo';
+  String get kominfoGuide => 'Guía de seguridad de ID';
 
   @override
   String get history => 'Historial de registros';
@@ -240,7 +249,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get configResetKominfo =>
-      'Configuración restablecida a los estándares recomendados por Kominfo.';
+      'Configuración restablecida a los estándares recomendados.';
 
   @override
   String get bannerUuPdp =>
@@ -628,7 +637,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get protectDigitalIdDesc =>
-      'El Ministerio de Comunicación y la Ley PDP exigen precaución al compartir fotos de identificación para evitar préstamos fraudulentos o cuentas ficticias.';
+      'Las normativas de protección de datos y buenas prácticas de privacidad exigen precaución al compartir fotos de identificación para evitar préstamos fraudulentos o cuentas ficticias.';
 
   @override
   String get safeSharingChecklist =>
@@ -943,7 +952,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get patternDiagonalBandDesc =>
-      'Una línea diagonal gruesa sobre el centro del documento (recomendado por Kominfo)';
+      'Una línea diagonal gruesa sobre el centro del documento (Recomendado)';
 
   @override
   String get patternRepeatedGrid => 'Cuadrícula repetida';
@@ -1215,7 +1224,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get pdfComplianceNote =>
-      'Conforme a los principios de protección de datos (Ley n.º 27/2022)';
+      'Conforme a los principios de protección de datos personales';
 
   @override
   String get pdfOnDevice => '100% En el dispositivo';
@@ -1246,7 +1255,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get presetBankUpdate => 'Actualización de datos del cliente';
 
   @override
-  String get presetFintech => 'Fintech / préstamos con licencia OJK';
+  String get presetFintech => 'Fintech / préstamos con licencia';
 
   @override
   String get presetPaylater => 'Activación de pago aplazado / tarjeta';
@@ -1276,16 +1285,16 @@ class AppLocalizationsEs extends AppLocalizations {
   String get presetKpr => 'Solicitud de hipoteca o inmueble';
 
   @override
-  String get presetInvestment => 'Cuenta de valores en IDX';
+  String get presetInvestment => 'Cuenta de valores / bróker';
 
   @override
-  String get presetCrypto => 'Verificación de cuenta cripto Bappebti';
+  String get presetCrypto => 'Verificación de cuenta cripto';
 
   @override
   String get presetEcommerce => 'Verificación de vendedor en marketplace';
 
   @override
-  String get presetBpjs => 'Reclamación de saldo BPJS';
+  String get presetBpjs => 'Reclamación de Seguridad Social';
 
   @override
   String get presetGovKelurahan => 'Registro civil / oficina local';
@@ -1385,7 +1394,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get redactionWeakWarning =>
-      'El desenfoque y el mosaico a veces se pueden revertir en textos pequeños como un número de identificación. Use Blackout para el NIK.';
+      'El desenfoque y el mosaico a veces se pueden revertir en textos pequeños como un número de identificación. Use Blackout para el número de ID.';
 
   @override
   String get historyEntryDeleted => 'Entrada eliminada';

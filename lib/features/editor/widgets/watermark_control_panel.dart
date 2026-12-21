@@ -33,6 +33,7 @@ class WatermarkControlPanel extends StatefulWidget {
   final Function(bool) onStripMetadataChanged;
   final Function(ExportFormat) onExportFormatChanged;
   final Function(int) onJpegQualityChanged;
+  final Future<void> Function()? onAutoDetectPii;
 
   const WatermarkControlPanel({
     super.key,
@@ -53,6 +54,7 @@ class WatermarkControlPanel extends StatefulWidget {
     required this.onStripMetadataChanged,
     required this.onExportFormatChanged,
     required this.onJpegQualityChanged,
+    this.onAutoDetectPii,
   });
 
   @override
@@ -266,6 +268,7 @@ class _WatermarkControlPanelState extends State<WatermarkControlPanel> {
                         onAdd: widget.onAddRedaction,
                         onRemove: widget.onRemoveRedaction,
                         onUpdate: widget.onUpdateRedaction,
+                        onAutoDetectPii: widget.onAutoDetectPii,
                       ),
                       _buildPrivacyTab(context),
                       _buildExportTab(context),

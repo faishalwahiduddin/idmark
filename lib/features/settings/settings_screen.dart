@@ -32,6 +32,9 @@ class SettingsScreen extends ConsumerWidget {
     'zh',
     'ja',
     'es',
+    'de',
+    'fr',
+    'pl',
   ];
 
   @override

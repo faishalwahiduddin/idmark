@@ -16,6 +16,7 @@ class RedactionTab extends StatelessWidget {
   final ValueChanged<RedactionBox> onAdd;
   final ValueChanged<String> onRemove;
   final ValueChanged<RedactionBox> onUpdate;
+  final Future<void> Function()? onAutoDetectPii;
 
   const RedactionTab({
     super.key,
@@ -23,6 +24,7 @@ class RedactionTab extends StatelessWidget {
     required this.onAdd,
     required this.onRemove,
     required this.onUpdate,
+    this.onAutoDetectPii,
   });
 
   @override
@@ -46,6 +48,14 @@ class RedactionTab extends StatelessWidget {
               'Seret kotak di foto untuk memindahkannya. Seret titik sudutnya untuk mengubah ukuran.',
         ),
         const SizedBox(height: 14),
+        if (onAutoDetectPii != null) ...[
+          FilledButton.tonalIcon(
+            onPressed: onAutoDetectPii,
+            icon: const Icon(Icons.auto_fix_high_outlined, size: 18),
+            label: const Text('Deteksi Otomatis Area Sensitif (ML)'),
+          ),
+          const SizedBox(height: 14),
+        ],
         Text(
           l10n?.quickSensorLabel ?? 'Tambah Sensor Cepat:',
           style: text.labelMedium?.copyWith(color: AppColors.slate400, fontWeight: FontWeight.w700),

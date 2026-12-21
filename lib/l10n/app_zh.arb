@@ -1,4 +1,5 @@
 {
+  "@@locale": "zh",
   "appName": "IDMark",
   "appDescription": "安全身份证水印",
   "tabWatermark": "水印",
@@ -23,13 +24,16 @@
   "localeChinese": "中文",
   "localeJapanese": "日语",
   "localeSpanish": "西班牙语",
+  "localeGerman": "德语",
+  "localeFrench": "法语",
+  "localePolish": "波兰语",
   "about": "关于",
   "cancel": "取消",
   "save": "保存",
   "delete": "删除",
   "edit": "编辑",
   "reset": "重置",
-  "kominfoGuide": "Kominfo指南",
+  "kominfoGuide": "证件安全指南",
   "history": "审计日志",
   "presets": "用户预设",
   "resetDefaults": "重置为默认值",
@@ -62,25 +66,80 @@
   "autoStripExif": "去除EXIF",
   "autoStripExifDesc": "去除GPS位置数据",
   "historySubtitle": "保存了 {count} 条记录",
+  "@historySubtitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "presetsSubtitle": "保存了 {count} 个模板",
-  "@@locale": "zh",
+  "@presetsSubtitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "selectImageFirst": "请先选择或拍摄身份证照片。",
   "checkConfigError": "检查配置：{error}",
+  "@checkConfigError": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
   "watermarkDone": "水印已完成！",
   "watermarkDoneDesc": "您的身份证明文件已通过全分辨率水印和永久遮盖获得保护，100%在设备端处理。",
   "hashCopied": "完整性哈希已复制到剪贴板！",
   "close": "关闭",
   "share": "分享",
   "resetWatermarkTooltip": "重置水印",
-  "configResetKominfo": "配置已重置为通信部推荐的标准。",
+  "configResetKominfo": "配置已重置为推荐标准。",
   "bannerUuPdp": "分享证件照片前：写明具体用途和日期，并遮住对方不需要的信息。",
   "sensorBoxAdded": "已添加遮蔽框 \"{label}\"。",
+  "@sensorBoxAdded": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      }
+    }
+  },
   "processingOnDevice": "正在设备端处理文件...",
   "saveDocument": "保存文件 ({format})",
+  "@saveDocument": {
+    "placeholders": {
+      "format": {
+        "type": "String"
+      }
+    }
+  },
   "shareDirect": "直接分享",
   "failedToExport": "导出文档失败：{error}",
+  "@failedToExport": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
   "shareSubject": "已加水印的身份文件 - {purpose}",
+  "@shareSubject": {
+    "placeholders": {
+      "purpose": {
+        "type": "String"
+      }
+    }
+  },
   "shareText": "通过 IDMark 安全加水印的身份证明文件 ({purpose}) • 100% 设备端",
+  "@shareText": {
+    "placeholders": {
+      "purpose": {
+        "type": "String"
+      }
+    }
+  },
   "watermarkConfigTitle": "水印配置",
   "sensorMaskTab": "遮盖 / 屏蔽",
   "privacyExifTab": "隐私与 EXIF",
@@ -107,7 +166,21 @@
   "deleteSensorTooltip": "删除遮盖",
   "sensorTypeLabel": "遮盖类型：",
   "positionX": "X 轴位置 ({percent}%)",
+  "@positionX": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
   "positionY": "Y 轴位置 ({percent}%)",
+  "@positionY": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
   "privacyComplianceIndex": "保护清单",
   "complianceChecklistTitle": "分享之前：",
   "checkPurposeTitle": "明确使用用途",
@@ -123,9 +196,26 @@
   "chooseExportFormat": "选择输出文档格式：",
   "jpegCompressionQuality": "JPEG 压缩质量",
   "protectionGrade": "防护等级 {grade} ({score}%)",
+  "@protectionGrade": {
+    "placeholders": {
+      "grade": {
+        "type": "String"
+      },
+      "score": {
+        "type": "int"
+      }
+    }
+  },
   "viewingOriginal": "查看原图",
   "holdToCompare": "长按：对比",
   "activeWatermarkWithCount": "已启用水印 ({count}处遮盖)",
+  "@activeWatermarkWithCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "activeWatermarkPreview": "水印预览中",
   "changePhoto": "更换照片",
   "deleteImage": "删除图像",
@@ -138,12 +228,33 @@
   "clearAllHistoryTooltip": "清空所有历史",
   "localPrivacyAuditLog": "本地隐私审计日志",
   "localPrivacyAuditLogDesc": "共有 {count} 份文件在设备本地完成安全水印盖章。记录仅保留在您的设备中。",
+  "@localPrivacyAuditLogDesc": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "searchHistoryHint": "搜索文档用途历史...",
   "noWatermarkedDocsYet": "暂无加水印文件",
   "noWatermarkedDocsDesc": "您已成功添加水印并导出的文档将在此记录审计日志。",
   "noHistoryFound": "未找到与搜索匹配的历史记录。",
   "scoreLabel": "得分 {score}%",
+  "@scoreLabel": {
+    "placeholders": {
+      "score": {
+        "type": "int"
+      }
+    }
+  },
   "sensitiveSensorsCount": "{count} 处遮盖",
+  "@sensitiveSensorsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "exifSanitized": "EXIF 已清除",
   "sha256Copied": "SHA-256 哈希已复制到剪贴板！",
   "clearHistoryConfirmTitle": "清空所有历史记录？",
@@ -155,14 +266,35 @@
   "officialTemplateDesc": "选择银行业务、求职等标准模板，或创建保存在设备上的自定义预设。",
   "searchTemplateHint": "搜索模板（银行、贷款、HR、抵押贷款、租赁）...",
   "showingTemplatesCount": "展示 {count} 个模板",
+  "@showingTemplatesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "createCustom": "创建自定义",
   "noTemplatesFound": "未找到符合筛选条件的模板。",
   "customBadge": "自定义",
   "deleteCustomPresetTooltip": "删除自定义预设",
   "activeBadge": "使用中",
   "patternInfo": "样式：{pattern}",
+  "@patternInfo": {
+    "placeholders": {
+      "pattern": {
+        "type": "String"
+      }
+    }
+  },
   "usePreset": "使用此预设",
   "presetApplied": "预设 \"{title}\" 已成功应用！",
+  "@presetApplied": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
   "createNewCustomPreset": "创建新自定义预设",
   "presetName": "预设名称",
   "presetNameHint": "例如：奖学金申请认证",
@@ -175,13 +307,34 @@
   "stampPattern": "图章样式",
   "savePreset": "保存预设",
   "customPresetSaved": "自定义预设 \"{title}\" 已保存！",
+  "@customPresetSaved": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
   "deletePresetConfirmTitle": "删除预设？",
   "deletePresetConfirmBody": "预设 \"{title}\" 将从您的本地模板列表中移除。",
+  "@deletePresetConfirmBody": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
   "presetDeletedSuccess": "预设已成功删除。",
   "protectDigitalId": "保护您的数字身份",
-  "protectDigitalIdDesc": "通信与信息技术部及个人数据保护法规定，在分享身份证照片时必须保持谨慎，以防被用于非法网贷担保或虚假账户开户。",
+  "protectDigitalIdDesc": "数据保护法规和隐私最佳实践要求在分享身份证照片时保持谨慎，以防被用于非法网贷担保或虚假账户开户。",
   "safeSharingChecklist": "发送身份证前的安全检查清单",
   "checklistDoneCount": "{count} / 5 已完成",
+  "@checklistDoneCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "checkItem1": "水印上清晰写明机构/接收方名称",
   "checkItem2": "印章上包含当前交易日期",
   "checkItem3": "水印横跨文字数据以防被裁剪",
@@ -197,156 +350,6 @@
   "appLabel": "应用",
   "officialKominfoGuide": "证件照片安全指南",
   "privacyAndSettings": "隐私与设置",
-  "@historySubtitle": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "@presetsSubtitle": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "@checkConfigError": {
-    "placeholders": {
-      "error": {
-        "type": "String"
-      }
-    }
-  },
-  "@sensorBoxAdded": {
-    "placeholders": {
-      "label": {
-        "type": "String"
-      }
-    }
-  },
-  "@saveDocument": {
-    "placeholders": {
-      "format": {
-        "type": "String"
-      }
-    }
-  },
-  "@failedToExport": {
-    "placeholders": {
-      "error": {
-        "type": "String"
-      }
-    }
-  },
-  "@shareSubject": {
-    "placeholders": {
-      "purpose": {
-        "type": "String"
-      }
-    }
-  },
-  "@shareText": {
-    "placeholders": {
-      "purpose": {
-        "type": "String"
-      }
-    }
-  },
-  "@positionX": {
-    "placeholders": {
-      "percent": {
-        "type": "int"
-      }
-    }
-  },
-  "@positionY": {
-    "placeholders": {
-      "percent": {
-        "type": "int"
-      }
-    }
-  },
-  "@protectionGrade": {
-    "placeholders": {
-      "grade": {
-        "type": "String"
-      },
-      "score": {
-        "type": "int"
-      }
-    }
-  },
-  "@activeWatermarkWithCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "@localPrivacyAuditLogDesc": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "@scoreLabel": {
-    "placeholders": {
-      "score": {
-        "type": "int"
-      }
-    }
-  },
-  "@sensitiveSensorsCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "@showingTemplatesCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "@patternInfo": {
-    "placeholders": {
-      "pattern": {
-        "type": "String"
-      }
-    }
-  },
-  "@presetApplied": {
-    "placeholders": {
-      "title": {
-        "type": "String"
-      }
-    }
-  },
-  "@customPresetSaved": {
-    "placeholders": {
-      "title": {
-        "type": "String"
-      }
-    }
-  },
-  "@deletePresetConfirmBody": {
-    "placeholders": {
-      "title": {
-        "type": "String"
-      }
-    }
-  },
-  "@checklistDoneCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "appLanguage": "应用语言",
   "timezone": "时区",
   "timezoneAuto": "自动（根据设备）",
@@ -447,7 +450,7 @@
   "themeMode": "主题模式",
   "identity": "身份",
   "patternDiagonalBand": "斜向条带",
-  "patternDiagonalBandDesc": "一条粗斜线横跨文件中央（Kominfo 推荐）",
+  "patternDiagonalBandDesc": "一条粗斜线横跨文件中央（推荐）",
   "patternRepeatedGrid": "重复网格",
   "patternRepeatedGridDesc": "整张照片铺满重复文字，实现最大防护",
   "patternBottomBar": "底部条带",
@@ -585,7 +588,7 @@
   },
   "defaultWatermarkText": "仅用于身份验证",
   "pdfHeader": "IDMARK — 带水印的身份文件",
-  "pdfComplianceNote": "符合个人数据保护原则（第 27/2022 号法律）",
+  "pdfComplianceNote": "符合个人数据保护原则",
   "pdfOnDevice": "100% 本地处理",
   "pdfPurposeLabel": "使用用途：",
   "pdfDateLabel": "交易日期：{date}",
@@ -608,7 +611,7 @@
   "catEcommerce": "电子商务",
   "presetBank": "开立银行账户",
   "presetBankUpdate": "银行客户资料更新",
-  "presetFintech": "OJK 持牌金融科技／借贷",
+  "presetFintech": "持牌金融科技／借贷",
   "presetPaylater": "先享后付／信用卡开通",
   "presetJob": "求职申请",
   "presetHrOnboarding": "新员工入职",
@@ -618,10 +621,10 @@
   "presetSimReplace": "SIM 卡丢失／损坏补办",
   "presetKredit": "租赁／多元金融申请",
   "presetKpr": "房贷／房产申请",
-  "presetInvestment": "IDX 股票证券账户",
-  "presetCrypto": "Bappebti 加密账户验证",
+  "presetInvestment": "股票证券账户",
+  "presetCrypto": "加密交易平台账户验证",
   "presetEcommerce": "电商平台商家验证",
-  "presetBpjs": "BPJS 公积金／余额提取",
+  "presetBpjs": "社保／公积金提取",
   "presetGovKelurahan": "户籍／街道办事处事务",
   "presetGlobalKyc": "国际 KYC 验证",
   "defaultInternalSubtext": "仅供内部文件使用",
@@ -647,7 +650,7 @@
   "redactionWidth": "宽度 ({value}%)",
   "redactionHeight": "高度 ({value}%)",
   "redactionDragHint": "在照片上拖动方框即可移动，拖动角上的圆点可调整大小。",
-  "redactionWeakWarning": "对于身份证号等小字，模糊和马赛克有时可被还原。NIK 请使用涂黑。",
+  "redactionWeakWarning": "对于身份证号等小字，模糊和马赛克有时可被还原。证件号请使用涂黑。",
   "historyEntryDeleted": "已删除记录",
   "undo": "撤销",
   "deleteEntry": "删除记录",

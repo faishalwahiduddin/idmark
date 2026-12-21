@@ -15,9 +15,11 @@ import '../../core/models/watermark_config.dart';
 import '../../core/providers/app_providers.dart';
 import '../../core/providers/timezone_provider.dart';
 import '../../core/services/document_saver.dart';
+import '../../core/ml/platform_ml_bridge.dart';
 import '../../core/services/pdf_export_service.dart';
 import '../../core/services/watermark_renderer_service.dart';
 import '../../core/utils/app_timezone.dart';
+import '../../core/utils/validators.dart';
 import '../../l10n/app_localizations.dart';
 import 'package:flutter/foundation.dart';
 import '../../core/utils/l10n_helpers.dart';
@@ -50,6 +52,74 @@ class _EditorScreenState extends ConsumerState<EditorScreen> {
         ScaffoldMessenger.of(context).showSnackBar(
           SnackBar(
             content: Text(e.toString().replaceAll('Exception: ', '').replaceAll('ArgumentError: ', '')),
+            backgroundColor: AppColors.danger,
+          ),
+        );
+      }
+    }
+  }
+
+  Future<void> _scanDocument() async {
+    try {
+      final bytes = await PlatformMlBridge.instance.scanDocument();
+      if (bytes == null) return;
+      final validationError = AppValidators.validateImageBytes(bytes.lengthInBytes);
+      if (validationError != null) {
+        throw ArgumentError(validationError);
+      }
+      ref.read(selectedImageBytesProvider.notifier).setImage(bytes);
+      await ref.read(watermarkConfigProvider.notifier).resetDateToToday();
+    } catch (e) {
+      if (mounted) {
+        ScaffoldMessenger.of(context).showSnackBar(
+          SnackBar(
+            content: Text(e.toString().replaceAll('Exception: ', '').replaceAll('ArgumentError: ', '')),
+            backgroundColor: AppColors.danger,
+          ),
+        );
+      }
+    }
+  }
+
+  Future<void> _autoDetectPii() async {
+    final imageBytes = ref.read(selectedImageBytesProvider);
+    final messenger = ScaffoldMessenger.of(context);
+    if (imageBytes == null) {
+      messenger.showSnackBar(
+        const SnackBar(
+          content: Text('Pilih atau scan dokumen terlebih dahulu.'),
+          backgroundColor: AppColors.warning,
+        ),
+      );
+      return;
+    }
+
+    try {
+      final detected = await PlatformMlBridge.instance.detectSensitiveAreas(imageBytes);
+      if (!mounted) return;
+      if (detected.isEmpty) {
+        messenger.showSnackBar(
+          const SnackBar(
+            content: Text('Tidak ada area sensitif terdeteksi otomatis. Tambahkan manual jika perlu.'),
+          ),
+        );
+        return;
+      }
+      final notifier = ref.read(watermarkConfigProvider.notifier);
+      for (final box in detected) {
+        await notifier.addRedaction(box);
+      }
+      if (!mounted) return;
+      messenger.showSnackBar(
+        SnackBar(
+          content: Text('${detected.length} area sensitif ditambahkan otomatis.'),
+        ),
+      );
+    } catch (e) {
+      if (mounted) {
+        messenger.showSnackBar(
+          SnackBar(
+            content: Text('Gagal deteksi ML: $e'),
             backgroundColor: AppColors.danger,
           ),
         );
@@ -555,6 +625,7 @@ class _EditorScreenState extends ConsumerState<EditorScreen> {
       maxPreviewHeight: maxHeight,
       onPickGallery: () => _pickImage(ImageSource.gallery),
       onPickCamera: () => _pickImage(ImageSource.camera),
+      onScanDocument: PlatformMlBridge.instance.isSupported ? _scanDocument : null,
       onClear: () => ref.read(selectedImageBytesProvider.notifier).setImage(null),
       onUpdateRedaction: notifier.updateRedaction,
       onAddQuickRedaction: (target) {
@@ -597,6 +668,7 @@ class _EditorScreenState extends ConsumerState<EditorScreen> {
       onStripMetadataChanged: notifier.updateStripMetadata,
       onExportFormatChanged: (f) => ref.read(exportFormatOverrideProvider.notifier).set(f),
       onJpegQualityChanged: notifier.updateJpegQuality,
+      onAutoDetectPii: PlatformMlBridge.instance.isSupported ? _autoDetectPii : null,
     );
   }
 

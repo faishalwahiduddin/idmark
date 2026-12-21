@@ -1,4 +1,5 @@
 {
+  "@@locale": "ar",
   "appName": "IDMark",
   "appDescription": "علامة مائية آمنة",
   "tabWatermark": "علامة مائية",
@@ -23,13 +24,16 @@
   "localeChinese": "الصينية",
   "localeJapanese": "اليابانية",
   "localeSpanish": "الإسبانية",
+  "localeGerman": "الألمانية",
+  "localeFrench": "الفرنسية",
+  "localePolish": "البولندية",
   "about": "حول",
   "cancel": "إلغاء",
   "save": "حفظ",
   "delete": "حذف",
   "edit": "تعديل",
   "reset": "إعادة تعيين",
-  "kominfoGuide": "دليل كومينفو",
+  "kominfoGuide": "دليل أمان الهوية",
   "history": "سجل التدقيق",
   "presets": "إعدادات المستخدم",
   "resetDefaults": "استعادة الافتراضيات",
@@ -62,25 +66,80 @@
   "autoStripExif": "إزالة EXIF",
   "autoStripExifDesc": "إزالة بيانات GPS",
   "historySubtitle": "تم حفظ {count} سجل",
+  "@historySubtitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "presetsSubtitle": "تم حفظ {count} قالب",
-  "@@locale": "ar",
+  "@presetsSubtitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "selectImageFirst": "يرجى تحديد أو التقاط صورة بطاقة الهوية أولاً.",
   "checkConfigError": "تحقق من الإعدادات: {error}",
+  "@checkConfigError": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
   "watermarkDone": "اكتملت العلامة المائية!",
   "watermarkDoneDesc": "تمت حماية وثيقة الهوية بنجاح بعلامة مائية كاملة الدقة وتغطية دائمة بنسبة 100٪ على الجهاز.",
   "hashCopied": "تم نسخ تجزئة السلامة إلى الحافظة!",
   "close": "إغلاق",
   "share": "مشاركة",
   "resetWatermarkTooltip": "إعادة ضبط العلامة المائية",
-  "configResetKominfo": "تمت استعادة التهيئة إلى معايير كومينفو الموصى بها.",
+  "configResetKominfo": "تمت استعادة الإعدادات إلى المعايير الموصى بها.",
   "bannerUuPdp": "قبل مشاركة صورة الهوية: أضف غرضًا محددًا والتاريخ، واحجب البيانات التي لا يحتاجها المستلم.",
   "sensorBoxAdded": "تمت إضافة صندوق الحجب \"{label}\".",
+  "@sensorBoxAdded": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      }
+    }
+  },
   "processingOnDevice": "جاري معالجة الوثيقة على الجهاز...",
   "saveDocument": "حفظ الوثيقة ({format})",
+  "@saveDocument": {
+    "placeholders": {
+      "format": {
+        "type": "String"
+      }
+    }
+  },
   "shareDirect": "مشاركة مباشرة",
   "failedToExport": "فشل تصدير الوثيقة: {error}",
+  "@failedToExport": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
   "shareSubject": "وثيقة هوية ذات علامة مائية - {purpose}",
+  "@shareSubject": {
+    "placeholders": {
+      "purpose": {
+        "type": "String"
+      }
+    }
+  },
   "shareText": "وثيقة هوية آمنة بعلامة مائية عبر IDMark ({purpose}) • 100٪ على الجهاز",
+  "@shareText": {
+    "placeholders": {
+      "purpose": {
+        "type": "String"
+      }
+    }
+  },
   "watermarkConfigTitle": "تهيئة العلامة المائية",
   "sensorMaskTab": "حجب / قناع",
   "privacyExifTab": "الخصوصية وبيانات EXIF",
@@ -107,7 +166,21 @@
   "deleteSensorTooltip": "حذف الحجب",
   "sensorTypeLabel": "نوع الحجب:",
   "positionX": "الموضع الأفقي ({percent}%)",
+  "@positionX": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
   "positionY": "الموضع الرأسي ({percent}%)",
+  "@positionY": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
   "privacyComplianceIndex": "قائمة الحماية",
   "complianceChecklistTitle": "قبل المشاركة:",
   "checkPurposeTitle": "غرض استخدام محدد",
@@ -123,9 +196,26 @@
   "chooseExportFormat": "اختر صيغة المستند الناتجة:",
   "jpegCompressionQuality": "جودة ضغط JPEG",
   "protectionGrade": "الحماية {grade} ({score}%)",
+  "@protectionGrade": {
+    "placeholders": {
+      "grade": {
+        "type": "String"
+      },
+      "score": {
+        "type": "int"
+      }
+    }
+  },
   "viewingOriginal": "عرض الأصل",
   "holdToCompare": "استمر بالضغط: مقارنة",
-  "activeWatermarkWithCount": "{count, plural, =1{العلامة المائية نشطة (حجب واحد)} other{العلامة المائية نشطة ({count} حجب)}}",
+  "activeWatermarkWithCount": "{count, plural, zero{العلامة المائية نشطة (بدون حجب)} one{العلامة المائية نشطة (حجب واحد)} two{العلامة المائية نشطة (حجبان)} few{العلامة المائية نشطة ({count} حجب)} many{العلامة المائية نشطة ({count} حجبًا)} other{العلامة المائية نشطة ({count} حجب)}}",
+  "@activeWatermarkWithCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "activeWatermarkPreview": "معاينة العلامة المائية النشطة",
   "changePhoto": "تغيير الصورة",
   "deleteImage": "حذف الصورة",
@@ -138,12 +228,33 @@
   "clearAllHistoryTooltip": "مسح كل السجل",
   "localPrivacyAuditLog": "سجل تدقيق الخصوصية المحلي",
   "localPrivacyAuditLogDesc": "تم ختم ما مجموعه {count} وثيقة بأمان بنسبة 100٪ على الجهاز. يتم تخزين هذا السجل على جهازك فقط.",
+  "@localPrivacyAuditLogDesc": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "searchHistoryHint": "البحث في سجل أغراض المستندات...",
   "noWatermarkedDocsYet": "لا توجد مستندات ذات علامة مائية بعد",
   "noWatermarkedDocsDesc": "المستندات التي أضفت إليها علامة مائية وقم بتصديرها سيتم تسجيل عمليات تدقيقها هنا.",
   "noHistoryFound": "لم يتم العثور على سجل يطابق بحثك.",
   "scoreLabel": "الدرجة {score}%",
-  "sensitiveSensorsCount": "{count, plural, =1{حجب واحد} other{{count} حجب}}",
+  "@scoreLabel": {
+    "placeholders": {
+      "score": {
+        "type": "int"
+      }
+    }
+  },
+  "sensitiveSensorsCount": "{count, plural, zero{0 حجب} one{حجب واحد} two{حجبان} few{{count} حجب} many{{count} حجبًا} other{{count} حجب}}",
+  "@sensitiveSensorsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "exifSanitized": "تم تنظيف EXIF",
   "sha256Copied": "تم نسخ تجزئة SHA-256 إلى الحافظة!",
   "clearHistoryConfirmTitle": "مسح كل السجل؟",
@@ -155,14 +266,35 @@
   "officialTemplateDesc": "اختر قوالب مصرفية أو لطلبات التوظيف، أو أنشئ إعدادات مسبقة مخصصة محفوظة على جهازك.",
   "searchTemplateHint": "البحث في القوالب (بنك، قرض، موارد بشرية، تمويل عقاري، إيجار)...",
   "showingTemplatesCount": "عرض {count} قالب",
+  "@showingTemplatesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "createCustom": "إنشاء مخصص",
   "noTemplatesFound": "لم يتم العثور على قوالب تطابق عامل التصفية.",
   "customBadge": "مخصص",
   "deleteCustomPresetTooltip": "حذف الإعداد المسبق المخصص",
   "activeBadge": "نشط",
   "patternInfo": "النمط: {pattern}",
+  "@patternInfo": {
+    "placeholders": {
+      "pattern": {
+        "type": "String"
+      }
+    }
+  },
   "usePreset": "استخدام الإعداد المسبق",
   "presetApplied": "تم تطبيق الإعداد المسبق \"{title}\" بنجاح!",
+  "@presetApplied": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
   "createNewCustomPreset": "إنشاء إعداد مسبق مخصص جديد",
   "presetName": "اسم الإعداد المسبق",
   "presetNameHint": "مثال: التحقق من المنحة الدراسية",
@@ -175,13 +307,34 @@
   "stampPattern": "نمط الختم",
   "savePreset": "حفظ الإعداد المسبق",
   "customPresetSaved": "تم حفظ الإعداد المسبق المخصص \"{title}\"!",
+  "@customPresetSaved": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
   "deletePresetConfirmTitle": "حذف الإعداد المسبق؟",
   "deletePresetConfirmBody": "سيتم حذف الإعداد المسبق \"{title}\" من قائمة القوالب المحلية لديك.",
+  "@deletePresetConfirmBody": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
   "presetDeletedSuccess": "تم حذف الإعداد المسبق بنجاح.",
   "protectDigitalId": "احمِ هويتك الرقمية",
-  "protectDigitalIdDesc": "تتطلب وزارة الاتصالات وقانون حماية البيانات رقم 27/2022 توخي الحذر عند مشاركة صور بطاقة الهوية لمنع استخدامها كضمان لقروض احتيالية أو فتح حسابات وهمية.",
+  "protectDigitalIdDesc": "تتطلب لوائح حماية البيانات وأفضل ممارسات الخصوصية توخي الحذر عند مشاركة صور بطاقة الهوية لمنع استخدامها كضمان لقروض احتيالية أو فتح حسابات وهمية.",
   "safeSharingChecklist": "قائمة التحقق الآمنة قبل إرسال بطاقة الهوية",
   "checklistDoneCount": "{count} / 5 مكتمل",
+  "@checklistDoneCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "checkItem1": "اسم المؤسسة/المستلم مكتوب بوضوح على العلامة المائية",
   "checkItem2": "تاريخ أحدث معاملة مضمن في الختم",
   "checkItem3": "العلامة المائية تعبر فوق بيانات النص حتى لا يمكن قصها",
@@ -197,156 +350,6 @@
   "appLabel": "التطبيق",
   "officialKominfoGuide": "دليل أمان صور الهوية",
   "privacyAndSettings": "الخصوصية والإعدادات",
-  "@historySubtitle": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "@presetsSubtitle": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "@checkConfigError": {
-    "placeholders": {
-      "error": {
-        "type": "String"
-      }
-    }
-  },
-  "@sensorBoxAdded": {
-    "placeholders": {
-      "label": {
-        "type": "String"
-      }
-    }
-  },
-  "@saveDocument": {
-    "placeholders": {
-      "format": {
-        "type": "String"
-      }
-    }
-  },
-  "@failedToExport": {
-    "placeholders": {
-      "error": {
-        "type": "String"
-      }
-    }
-  },
-  "@shareSubject": {
-    "placeholders": {
-      "purpose": {
-        "type": "String"
-      }
-    }
-  },
-  "@shareText": {
-    "placeholders": {
-      "purpose": {
-        "type": "String"
-      }
-    }
-  },
-  "@positionX": {
-    "placeholders": {
-      "percent": {
-        "type": "int"
-      }
-    }
-  },
-  "@positionY": {
-    "placeholders": {
-      "percent": {
-        "type": "int"
-      }
-    }
-  },
-  "@protectionGrade": {
-    "placeholders": {
-      "grade": {
-        "type": "String"
-      },
-      "score": {
-        "type": "int"
-      }
-    }
-  },
-  "@activeWatermarkWithCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "@localPrivacyAuditLogDesc": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "@scoreLabel": {
-    "placeholders": {
-      "score": {
-        "type": "int"
-      }
-    }
-  },
-  "@sensitiveSensorsCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "@showingTemplatesCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "@patternInfo": {
-    "placeholders": {
-      "pattern": {
-        "type": "String"
-      }
-    }
-  },
-  "@presetApplied": {
-    "placeholders": {
-      "title": {
-        "type": "String"
-      }
-    }
-  },
-  "@customPresetSaved": {
-    "placeholders": {
-      "title": {
-        "type": "String"
-      }
-    }
-  },
-  "@deletePresetConfirmBody": {
-    "placeholders": {
-      "title": {
-        "type": "String"
-      }
-    }
-  },
-  "@checklistDoneCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "appLanguage": "لغة التطبيق",
   "timezone": "المنطقة الزمنية",
   "timezoneAuto": "تلقائي (حسب الجهاز)",
@@ -447,7 +450,7 @@
   "themeMode": "وضع المظهر",
   "identity": "الهوية",
   "patternDiagonalBand": "شريط مائل",
-  "patternDiagonalBandDesc": "خط مائل عريض واحد يعبر وسط المستند (موصى به من كومينفو)",
+  "patternDiagonalBandDesc": "خط مائل عريض واحد يعبر وسط المستند (موصى به)",
   "patternRepeatedGrid": "شبكة متكررة",
   "patternRepeatedGridDesc": "نص متكرر على كامل الصورة لأقصى حماية",
   "patternBottomBar": "شريط سفلي",
@@ -498,7 +501,7 @@
   "shareCardPurposeLabel": "للغرض المحدد:",
   "shareCardPrivacyScore": "درجة الخصوصية",
   "shareCardRedactions": "الحجب",
-  "shareCardAreaCount": "{count, plural, =1{منطقة واحدة} other{{count} منطقة}}",
+  "shareCardAreaCount": "{count, plural, zero{0 مناطق} one{منطقة واحدة} two{منطقتان} few{{count} مناطق} many{{count} منطقة} other{{count} منطقة}}",
   "@shareCardAreaCount": {
     "placeholders": {
       "count": {
@@ -542,7 +545,7 @@
       }
     }
   },
-  "shareProofRedactionLine": "{count, plural, =1{✂️ حجب دائم: منطقة واحدة مغطاة} other{✂️ حجب دائم: {count} منطقة مغطاة}}",
+  "shareProofRedactionLine": "{count, plural, zero{✂️ حجب دائم: بدون مناطق مغطاة} one{✂️ حجب دائم: منطقة واحدة مغطاة} two{✂️ حجب دائم: منطقتان مغطاتان} few{✂️ حجب دائم: {count} مناطق مغطاة} many{✂️ حجب دائم: {count} منطقة مغطاة} other{✂️ حجب دائم: {count} منطقة مغطاة}}",
   "@shareProofRedactionLine": {
     "placeholders": {
       "count": {
@@ -585,7 +588,7 @@
   },
   "defaultWatermarkText": "للتحقق من الهوية فقط",
   "pdfHeader": "IDMARK — مستند هوية بعلامة مائية",
-  "pdfComplianceNote": "وفق مبادئ حماية البيانات الشخصية (القانون رقم 27/2022)",
+  "pdfComplianceNote": "وفق مبادئ ومعايير حماية البيانات الشخصية",
   "pdfOnDevice": "100% على الجهاز",
   "pdfPurposeLabel": "الغرض من الاستخدام: ",
   "pdfDateLabel": "تاريخ المعاملة: {date}",
@@ -608,7 +611,7 @@
   "catEcommerce": "التجارة الإلكترونية",
   "presetBank": "فتح حساب مصرفي",
   "presetBankUpdate": "تحديث بيانات عميل البنك",
-  "presetFintech": "تمويل تقني مرخّص من OJK",
+  "presetFintech": "تمويل تقني مرخّص",
   "presetPaylater": "تفعيل الدفع الآجل / بطاقة الائتمان",
   "presetJob": "طلب وظيفة",
   "presetHrOnboarding": "تسجيل موظف جديد",
@@ -618,10 +621,10 @@
   "presetSimReplace": "استبدال شريحة SIM المفقودة أو التالفة",
   "presetKredit": "طلب تمويل تأجيري",
   "presetKpr": "طلب رهن عقاري",
-  "presetInvestment": "حساب أوراق مالية في بورصة IDX",
-  "presetCrypto": "التحقق من حساب العملات المشفرة (بابيبتي)",
+  "presetInvestment": "حساب وساطة أوراق مالية",
+  "presetCrypto": "التحقق من حساب العملات الرقمية",
   "presetEcommerce": "التحقق من تاجر السوق الإلكتروني",
-  "presetBpjs": "مطالبة بمستحقات BPJS",
+  "presetBpjs": "مطالبة بمستحقات الضمان الاجتماعي",
   "presetGovKelurahan": "إدارة السجلات المدنية",
   "presetGlobalKyc": "التحقق الدولي من الهوية (KYC)",
   "defaultInternalSubtext": "للمستندات الداخلية فقط",

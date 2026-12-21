@@ -1,4 +1,5 @@
 {
+  "@@locale": "es",
   "appName": "IDMark",
   "appDescription": "Marca de agua segura",
   "tabWatermark": "Marca",
@@ -23,13 +24,16 @@
   "localeChinese": "Chino",
   "localeJapanese": "Japonés",
   "localeSpanish": "Castellano",
+  "localeGerman": "Alemán",
+  "localeFrench": "Francés",
+  "localePolish": "Polaco",
   "about": "Acerca de",
   "cancel": "Cancelar",
   "save": "Guardar",
   "delete": "Eliminar",
   "edit": "Editar",
   "reset": "Restablecer",
-  "kominfoGuide": "Guía Kominfo",
+  "kominfoGuide": "Guía de seguridad de ID",
   "history": "Historial de registros",
   "presets": "Preajustes de usuario",
   "resetDefaults": "Restablecer valores",
@@ -62,25 +66,80 @@
   "autoStripExif": "Eliminar EXIF",
   "autoStripExifDesc": "Eliminar metadatos GPS",
   "historySubtitle": "{count} registros guardados",
+  "@historySubtitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "presetsSubtitle": "{count} plantillas guardadas",
-  "@@locale": "es",
+  "@presetsSubtitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "selectImageFirst": "Seleccione o tome una foto de su identificación primero.",
   "checkConfigError": "Verifique la configuración: {error}",
+  "@checkConfigError": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
   "watermarkDone": "¡Marca de agua completada!",
   "watermarkDoneDesc": "Su documento de identidad ha sido protegido con éxito con una marca de agua de resolución completa y censura permanente 100% en el dispositivo.",
   "hashCopied": "¡Hash de integridad copiado al portapapeles!",
   "close": "Cerrar",
   "share": "Compartir",
   "resetWatermarkTooltip": "Restablecer marca de agua",
-  "configResetKominfo": "Configuración restablecida a los estándares recomendados por Kominfo.",
+  "configResetKominfo": "Configuración restablecida a los estándares recomendados.",
   "bannerUuPdp": "Antes de compartir una foto de identificación: añada un propósito concreto y la fecha, y cubra los datos que el destinatario no necesita.",
   "sensorBoxAdded": "Se agregó el cuadro de censura \"{label}\".",
+  "@sensorBoxAdded": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      }
+    }
+  },
   "processingOnDevice": "Procesando documento en el dispositivo...",
   "saveDocument": "Guardar documento ({format})",
+  "@saveDocument": {
+    "placeholders": {
+      "format": {
+        "type": "String"
+      }
+    }
+  },
   "shareDirect": "Compartir directamente",
   "failedToExport": "Error al exportar el documento: {error}",
+  "@failedToExport": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
   "shareSubject": "Documento de identidad con marca de agua - {purpose}",
+  "@shareSubject": {
+    "placeholders": {
+      "purpose": {
+        "type": "String"
+      }
+    }
+  },
   "shareText": "Documento de identidad seguro con marca de agua vía IDMark ({purpose}) • 100% en el dispositivo",
+  "@shareText": {
+    "placeholders": {
+      "purpose": {
+        "type": "String"
+      }
+    }
+  },
   "watermarkConfigTitle": "Configuración de marca de agua",
   "sensorMaskTab": "Censura / Máscara",
   "privacyExifTab": "Privacidad y EXIF",
@@ -107,7 +166,21 @@
   "deleteSensorTooltip": "Eliminar censura",
   "sensorTypeLabel": "Tipo de censura:",
   "positionX": "Posición X ({percent}%)",
+  "@positionX": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
   "positionY": "Posición Y ({percent}%)",
+  "@positionY": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
   "privacyComplianceIndex": "Lista de protección",
   "complianceChecklistTitle": "Antes de compartir:",
   "checkPurposeTitle": "Propósito de uso específico",
@@ -123,9 +196,26 @@
   "chooseExportFormat": "Elija el formato del documento de salida:",
   "jpegCompressionQuality": "Calidad de compresión JPEG",
   "protectionGrade": "Protección {grade} ({score}%)",
+  "@protectionGrade": {
+    "placeholders": {
+      "grade": {
+        "type": "String"
+      },
+      "score": {
+        "type": "int"
+      }
+    }
+  },
   "viewingOriginal": "Viendo original",
   "holdToCompare": "Mantener: Comparar",
   "activeWatermarkWithCount": "{count, plural, =1{Marca de agua activa (1 censura)} other{Marca de agua activa ({count} censuras)}}",
+  "@activeWatermarkWithCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "activeWatermarkPreview": "Vista previa de marca de agua activa",
   "changePhoto": "Cambiar foto",
   "deleteImage": "Eliminar imagen",
@@ -138,12 +228,33 @@
   "clearAllHistoryTooltip": "Borrar todo el historial",
   "localPrivacyAuditLog": "Registro de auditoría de privacidad local",
   "localPrivacyAuditLogDesc": "Un total de {count} documentos se han sellado de forma segura 100% en el dispositivo. Este registro solo se almacena en su dispositivo.",
+  "@localPrivacyAuditLogDesc": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "searchHistoryHint": "Buscar historial de propósitos de documentos...",
   "noWatermarkedDocsYet": "Aún no hay documentos con marca de agua",
   "noWatermarkedDocsDesc": "Los documentos a los que agregue marca de agua y exporte registrarán su auditoría aquí.",
   "noHistoryFound": "No se encontró ningún historial que coincida con la búsqueda.",
   "scoreLabel": "Puntuación {score}%",
+  "@scoreLabel": {
+    "placeholders": {
+      "score": {
+        "type": "int"
+      }
+    }
+  },
   "sensitiveSensorsCount": "{count, plural, =1{1 censura} other{{count} censuras}}",
+  "@sensitiveSensorsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "exifSanitized": "EXIF saneado",
   "sha256Copied": "¡Hash SHA-256 copiado al portapapeles!",
   "clearHistoryConfirmTitle": "¿Borrar todo el historial?",
@@ -155,14 +266,35 @@
   "officialTemplateDesc": "Elija plantillas bancarias, solicitudes de empleo o cree ajustes personalizados guardados en su dispositivo.",
   "searchTemplateHint": "Buscar plantillas (banco, préstamos, rrhh, hipoteca, alquiler)...",
   "showingTemplatesCount": "Mostrando {count} plantillas",
+  "@showingTemplatesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "createCustom": "Crear personalizado",
   "noTemplatesFound": "No se encontraron plantillas que coincidan con el filtro.",
   "customBadge": "Personalizado",
   "deleteCustomPresetTooltip": "Eliminar ajuste personalizado",
   "activeBadge": "Activo",
   "patternInfo": "Patrón: {pattern}",
+  "@patternInfo": {
+    "placeholders": {
+      "pattern": {
+        "type": "String"
+      }
+    }
+  },
   "usePreset": "Usar ajuste",
   "presetApplied": "¡Ajuste \"{title}\" aplicado con éxito!",
+  "@presetApplied": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
   "createNewCustomPreset": "Crear nuevo ajuste personalizado",
   "presetName": "Nombre del ajuste",
   "presetNameHint": "Ej.: Verificación de beca",
@@ -175,13 +307,34 @@
   "stampPattern": "Patrón de sello",
   "savePreset": "Guardar ajuste",
   "customPresetSaved": "¡Ajuste personalizado \"{title}\" guardado!",
+  "@customPresetSaved": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
   "deletePresetConfirmTitle": "¿Eliminar ajuste?",
   "deletePresetConfirmBody": "El ajuste \"{title}\" se eliminará de su lista local de plantillas.",
+  "@deletePresetConfirmBody": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
   "presetDeletedSuccess": "Ajuste eliminado con éxito.",
   "protectDigitalId": "Proteja su identidad digital",
-  "protectDigitalIdDesc": "El Ministerio de Comunicación y la Ley PDP exigen precaución al compartir fotos de identificación para evitar préstamos fraudulentos o cuentas ficticias.",
+  "protectDigitalIdDesc": "Las normativas de protección de datos y buenas prácticas de privacidad exigen precaución al compartir fotos de identificación para evitar préstamos fraudulentos o cuentas ficticias.",
   "safeSharingChecklist": "Lista segura antes de enviar su identificación",
   "checklistDoneCount": "{count} / 5 completado",
+  "@checklistDoneCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "checkItem1": "Nombre de institución/receptor claramente escrito en la marca de agua",
   "checkItem2": "Fecha de transacción reciente incluida en el sello",
   "checkItem3": "Marca de agua cruzada sobre el texto para que no pueda recortarse",
@@ -197,156 +350,6 @@
   "appLabel": "Aplicación",
   "officialKominfoGuide": "Guía de seguridad para fotos de identificación",
   "privacyAndSettings": "Privacidad y ajustes",
-  "@historySubtitle": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "@presetsSubtitle": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "@checkConfigError": {
-    "placeholders": {
-      "error": {
-        "type": "String"
-      }
-    }
-  },
-  "@sensorBoxAdded": {
-    "placeholders": {
-      "label": {
-        "type": "String"
-      }
-    }
-  },
-  "@saveDocument": {
-    "placeholders": {
-      "format": {
-        "type": "String"
-      }
-    }
-  },
-  "@failedToExport": {
-    "placeholders": {
-      "error": {
-        "type": "String"
-      }
-    }
-  },
-  "@shareSubject": {
-    "placeholders": {
-      "purpose": {
-        "type": "String"
-      }
-    }
-  },
-  "@shareText": {
-    "placeholders": {
-      "purpose": {
-        "type": "String"
-      }
-    }
-  },
-  "@positionX": {
-    "placeholders": {
-      "percent": {
-        "type": "int"
-      }
-    }
-  },
-  "@positionY": {
-    "placeholders": {
-      "percent": {
-        "type": "int"
-      }
-    }
-  },
-  "@protectionGrade": {
-    "placeholders": {
-      "grade": {
-        "type": "String"
-      },
-      "score": {
-        "type": "int"
-      }
-    }
-  },
-  "@activeWatermarkWithCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "@localPrivacyAuditLogDesc": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "@scoreLabel": {
-    "placeholders": {
-      "score": {
-        "type": "int"
-      }
-    }
-  },
-  "@sensitiveSensorsCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "@showingTemplatesCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "@patternInfo": {
-    "placeholders": {
-      "pattern": {
-        "type": "String"
-      }
-    }
-  },
-  "@presetApplied": {
-    "placeholders": {
-      "title": {
-        "type": "String"
-      }
-    }
-  },
-  "@customPresetSaved": {
-    "placeholders": {
-      "title": {
-        "type": "String"
-      }
-    }
-  },
-  "@deletePresetConfirmBody": {
-    "placeholders": {
-      "title": {
-        "type": "String"
-      }
-    }
-  },
-  "@checklistDoneCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "appLanguage": "Idioma de la aplicación",
   "timezone": "Zona Horaria",
   "timezoneAuto": "Automático (según dispositivo)",
@@ -447,7 +450,7 @@
   "themeMode": "Modo de tema",
   "identity": "Identidad",
   "patternDiagonalBand": "Banda diagonal",
-  "patternDiagonalBandDesc": "Una línea diagonal gruesa sobre el centro del documento (recomendado por Kominfo)",
+  "patternDiagonalBandDesc": "Una línea diagonal gruesa sobre el centro del documento (Recomendado)",
   "patternRepeatedGrid": "Cuadrícula repetida",
   "patternRepeatedGridDesc": "Texto repetido por toda la foto para máxima protección",
   "patternBottomBar": "Barra inferior",
@@ -585,7 +588,7 @@
   },
   "defaultWatermarkText": "SOLO PARA VERIFICACIÓN DE IDENTIDAD",
   "pdfHeader": "IDMARK — DOCUMENTO DE IDENTIDAD CON MARCA",
-  "pdfComplianceNote": "Conforme a los principios de protección de datos (Ley n.º 27/2022)",
+  "pdfComplianceNote": "Conforme a los principios de protección de datos personales",
   "pdfOnDevice": "100% En el dispositivo",
   "pdfPurposeLabel": "Propósito de uso: ",
   "pdfDateLabel": "Fecha de la transacción: {date}",
@@ -608,7 +611,7 @@
   "catEcommerce": "Comercio electrónico",
   "presetBank": "Apertura de cuenta bancaria",
   "presetBankUpdate": "Actualización de datos del cliente",
-  "presetFintech": "Fintech / préstamos con licencia OJK",
+  "presetFintech": "Fintech / préstamos con licencia",
   "presetPaylater": "Activación de pago aplazado / tarjeta",
   "presetJob": "Solicitud de empleo",
   "presetHrOnboarding": "Incorporación de nuevo empleado",
@@ -618,10 +621,10 @@
   "presetSimReplace": "Reposición de SIM perdida o dañada",
   "presetKredit": "Solicitud de leasing o multifinanciación",
   "presetKpr": "Solicitud de hipoteca o inmueble",
-  "presetInvestment": "Cuenta de valores en IDX",
-  "presetCrypto": "Verificación de cuenta cripto Bappebti",
+  "presetInvestment": "Cuenta de valores / bróker",
+  "presetCrypto": "Verificación de cuenta cripto",
   "presetEcommerce": "Verificación de vendedor en marketplace",
-  "presetBpjs": "Reclamación de saldo BPJS",
+  "presetBpjs": "Reclamación de Seguridad Social",
   "presetGovKelurahan": "Registro civil / oficina local",
   "presetGlobalKyc": "Verificación KYC internacional",
   "defaultInternalSubtext": "SOLO PARA DOCUMENTOS INTERNOS",
@@ -647,7 +650,7 @@
   "redactionWidth": "Ancho ({value}%)",
   "redactionHeight": "Alto ({value}%)",
   "redactionDragHint": "Arrastre un recuadro en la foto para moverlo. Arrastre el punto de la esquina para cambiar su tamaño.",
-  "redactionWeakWarning": "El desenfoque y el mosaico a veces se pueden revertir en textos pequeños como un número de identificación. Use Blackout para el NIK.",
+  "redactionWeakWarning": "El desenfoque y el mosaico a veces se pueden revertir en textos pequeños como un número de identificación. Use Blackout para el número de ID.",
   "historyEntryDeleted": "Entrada eliminada",
   "undo": "Deshacer",
   "deleteEntry": "Eliminar entrada",

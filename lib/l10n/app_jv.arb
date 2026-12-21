@@ -1,4 +1,5 @@
 {
+  "@@locale": "jv",
   "appName": "IDMark",
   "appDescription": "Watermark KTP Aman",
   "tabWatermark": "Tandha Banyu",
@@ -23,6 +24,9 @@
   "localeChinese": "Basa Cina",
   "localeJapanese": "Basa Jepang",
   "localeSpanish": "Basa Spanyol",
+  "localeGerman": "Basa Jerman",
+  "localeFrench": "Basa Prancis",
+  "localePolish": "Basa Polandia",
   "about": "Babagan",
   "cancel": "Batal",
   "save": "Simpen",
@@ -62,10 +66,30 @@
   "autoStripExif": "Busak EXIF",
   "autoStripExifDesc": "Busak data lokasi GPS",
   "historySubtitle": "Kesimpen {count} cathetan",
+  "@historySubtitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "presetsSubtitle": "{count} template kesimpen",
-  "@@locale": "jv",
+  "@presetsSubtitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "selectImageFirst": "Pilih utawa jupuk foto KTP dhisik.",
   "checkConfigError": "Priksa konfigurasi: {error}",
+  "@checkConfigError": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
   "watermarkDone": "Watermark Rampung!",
   "watermarkDoneDesc": "Dokumen KTP panjenengan wis kasil dilindhungi nganggo watermark resolusi kebak lan sensor permanen 100% ing piranti.",
   "hashCopied": "Hash integritas kasalin ing clipboard!",
@@ -75,12 +99,47 @@
   "configResetKominfo": "Konfigurasi dibalekake menyang standar rekomendasi Kominfo.",
   "bannerUuPdp": "Sadurungé nuduhaké foto KTP: tulisen tujuan tartamtu lan tanggal, banjur tutupen data sing ora dibutuhaké panampa.",
   "sensorBoxAdded": "Kothak sensor \"{label}\" ditambahi.",
+  "@sensorBoxAdded": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      }
+    }
+  },
   "processingOnDevice": "Mroses Dokumen Ing Piranti...",
   "saveDocument": "Simpen Dokumen ({format})",
+  "@saveDocument": {
+    "placeholders": {
+      "format": {
+        "type": "String"
+      }
+    }
+  },
   "shareDirect": "Bagekake Langsung",
   "failedToExport": "Gagal ngèkspor dokumen: {error}",
+  "@failedToExport": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
   "shareSubject": "Dokumen Idhèntitas Kanthi Watermark - {purpose}",
+  "@shareSubject": {
+    "placeholders": {
+      "purpose": {
+        "type": "String"
+      }
+    }
+  },
   "shareText": "Dokumen idhèntitas mawa watermark aman liwat IDMark ({purpose}) • 100% ing piranti",
+  "@shareText": {
+    "placeholders": {
+      "purpose": {
+        "type": "String"
+      }
+    }
+  },
   "watermarkConfigTitle": "Konfigurasi Watermark",
   "sensorMaskTab": "Sensor / Topeng",
   "privacyExifTab": "Privasi & EXIF",
@@ -107,7 +166,21 @@
   "deleteSensorTooltip": "Busak Sensor",
   "sensorTypeLabel": "Jinis Sensor:",
   "positionX": "Posisi X ({percent}%)",
+  "@positionX": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
   "positionY": "Posisi Y ({percent}%)",
+  "@positionY": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
   "privacyComplianceIndex": "Checklist Pangayoman",
   "complianceChecklistTitle": "Sadurungé dibagi:",
   "checkPurposeTitle": "Tujuan Panggunan Spesifik",
@@ -123,9 +196,26 @@
   "chooseExportFormat": "Pilih Format Dokumen Asil:",
   "jpegCompressionQuality": "Kualitas Kompresi JPEG",
   "protectionGrade": "Proteksi {grade} ({score}%)",
+  "@protectionGrade": {
+    "placeholders": {
+      "grade": {
+        "type": "String"
+      },
+      "score": {
+        "type": "int"
+      }
+    }
+  },
   "viewingOriginal": "Ndeleng Asli",
   "holdToCompare": "Tahan: Bandingake",
   "activeWatermarkWithCount": "{count, plural, =1{Watermark Aktif (1 sensor)} other{Watermark Aktif ({count} sensor)}}",
+  "@activeWatermarkWithCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "activeWatermarkPreview": "Pratinjau Watermark Aktif",
   "changePhoto": "Ganti Foto",
   "deleteImage": "Busak Gambar",
@@ -138,12 +228,33 @@
   "clearAllHistoryTooltip": "Busak Kabeh Riwayat",
   "localPrivacyAuditLog": "Audit Log Privasi Lokal",
   "localPrivacyAuditLogDesc": "Gunggung {count} dokumen wis dicap kanthi aman 100% ing piranti. Cathetan iki mung disimpen ing piranti sampeyan.",
+  "@localPrivacyAuditLogDesc": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "searchHistoryHint": "Goleki riwayat tujuan dokumen...",
   "noWatermarkedDocsYet": "Durung Ana Dokumen Mawa Watermark",
   "noWatermarkedDocsDesc": "Dokumen sing kasil panjenengan wenehi watermark lan ekspor bakal dicathet log audit-e ing kene.",
   "noHistoryFound": "Ora ditemokake riwayat sing cocog karo padosan.",
   "scoreLabel": "Skor {score}%",
+  "@scoreLabel": {
+    "placeholders": {
+      "score": {
+        "type": "int"
+      }
+    }
+  },
   "sensitiveSensorsCount": "{count, plural, =1{1 sensor} other{{count} sensor}}",
+  "@sensitiveSensorsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "exifSanitized": "EXIF Diresiki",
   "sha256Copied": "Hash SHA-256 kasalin ing clipboard!",
   "clearHistoryConfirmTitle": "Busak Kabeh Riwayat?",
@@ -155,14 +266,35 @@
   "officialTemplateDesc": "Pilih cithakan standar perbankan, lamaran kerja, utawa gawe preset kustom pribadi sing disimpen ing piranti sampeyan.",
   "searchTemplateHint": "Goleki cithakan (bank, pinjol, hrd, kpr, rental)...",
   "showingTemplatesCount": "Nampilake {count} cithakan",
+  "@showingTemplatesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "createCustom": "Gawe Kustom",
   "noTemplatesFound": "Ora ditemokake cithakan sing cocog karo panyaring.",
   "customBadge": "Kustom",
   "deleteCustomPresetTooltip": "Busak Preset Kustom",
   "activeBadge": "Aktif",
   "patternInfo": "Pola: {pattern}",
+  "@patternInfo": {
+    "placeholders": {
+      "pattern": {
+        "type": "String"
+      }
+    }
+  },
   "usePreset": "Gunakake Preset",
   "presetApplied": "Preset \"{title}\" kasil ditrapake!",
+  "@presetApplied": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
   "createNewCustomPreset": "Gawe Preset Kustom Anyar",
   "presetName": "Jeneng Preset",
   "presetNameHint": "Tuladha: Verifikasi Beasiswa Kemendikbud",
@@ -175,13 +307,34 @@
   "stampPattern": "Pola Cap",
   "savePreset": "Simpen Preset",
   "customPresetSaved": "Preset kustom \"{title}\" kasimpen!",
+  "@customPresetSaved": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
   "deletePresetConfirmTitle": "Busak Preset?",
   "deletePresetConfirmBody": "Preset \"{title}\" bakal dibusak saka dhaptar cithakan lokal panjenengan.",
+  "@deletePresetConfirmBody": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
   "presetDeletedSuccess": "Preset kasil dibusak.",
   "protectDigitalId": "Lindhungi Idhèntitas Digital Sampeyan",
   "protectDigitalIdDesc": "Kementerian Kominfo lan UU No. 27/2022 (PDP) ngwajibake masyarakat luwih ngati-ati nalika nuduhake foto KTP supaya ora digunakake kanggo jaminan pinjol ilegal utawa rekening fiktif.",
   "safeSharingChecklist": "Checklist Aman Sadurunge Kirim KTP",
   "checklistDoneCount": "{count} / 5 Rampung",
+  "@checklistDoneCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "checkItem1": "Jeneng instansi/panampa tinulis kanthi cetha ing watermark",
   "checkItem2": "Tanggal transaksi paling anyar dilebokake ing cap",
   "checkItem3": "Watermark malang ing sadhuwure teks supaya ora bisa dipotong",
@@ -197,156 +350,6 @@
   "appLabel": "Aplikasi",
   "officialKominfoGuide": "Pandhuan Keamanan Foto KTP",
   "privacyAndSettings": "Privasi & Pangaturan",
-  "@historySubtitle": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "@presetsSubtitle": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "@checkConfigError": {
-    "placeholders": {
-      "error": {
-        "type": "String"
-      }
-    }
-  },
-  "@sensorBoxAdded": {
-    "placeholders": {
-      "label": {
-        "type": "String"
-      }
-    }
-  },
-  "@saveDocument": {
-    "placeholders": {
-      "format": {
-        "type": "String"
-      }
-    }
-  },
-  "@failedToExport": {
-    "placeholders": {
-      "error": {
-        "type": "String"
-      }
-    }
-  },
-  "@shareSubject": {
-    "placeholders": {
-      "purpose": {
-        "type": "String"
-      }
-    }
-  },
-  "@shareText": {
-    "placeholders": {
-      "purpose": {
-        "type": "String"
-      }
-    }
-  },
-  "@positionX": {
-    "placeholders": {
-      "percent": {
-        "type": "int"
-      }
-    }
-  },
-  "@positionY": {
-    "placeholders": {
-      "percent": {
-        "type": "int"
-      }
-    }
-  },
-  "@protectionGrade": {
-    "placeholders": {
-      "grade": {
-        "type": "String"
-      },
-      "score": {
-        "type": "int"
-      }
-    }
-  },
-  "@activeWatermarkWithCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "@localPrivacyAuditLogDesc": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "@scoreLabel": {
-    "placeholders": {
-      "score": {
-        "type": "int"
-      }
-    }
-  },
-  "@sensitiveSensorsCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "@showingTemplatesCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "@patternInfo": {
-    "placeholders": {
-      "pattern": {
-        "type": "String"
-      }
-    }
-  },
-  "@presetApplied": {
-    "placeholders": {
-      "title": {
-        "type": "String"
-      }
-    }
-  },
-  "@customPresetSaved": {
-    "placeholders": {
-      "title": {
-        "type": "String"
-      }
-    }
-  },
-  "@deletePresetConfirmBody": {
-    "placeholders": {
-      "title": {
-        "type": "String"
-      }
-    }
-  },
-  "@checklistDoneCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "appLanguage": "Basa Aplikasi",
   "timezone": "Zona Wektu",
   "timezoneAuto": "Otomatis (miturut piranti)",

@@ -24,6 +24,7 @@ class WatermarkCanvasPreview extends StatefulWidget {
   final tz.Location? zone;
   final VoidCallback onPickGallery;
   final VoidCallback onPickCamera;
+  final VoidCallback? onScanDocument;
   final VoidCallback onClear;
   final Function(RedactionPresetTarget)? onAddQuickRedaction;
 
@@ -43,6 +44,7 @@ class WatermarkCanvasPreview extends StatefulWidget {
     this.zone,
     required this.onPickGallery,
     required this.onPickCamera,
+    this.onScanDocument,
     required this.onClear,
     this.onAddQuickRedaction,
     this.onUpdateRedaction,
@@ -622,6 +624,16 @@ class _WatermarkCanvasPreviewState extends State<WatermarkCanvasPreview> {
                     label: Text(l10n?.takePhoto ?? 'Ambil Foto'),
                   ),
                 ),
+                if (widget.onScanDocument != null)
+                  PressScale(
+                    scale: 0.97,
+                    child: OutlinedButton.icon(
+                      onPressed: widget.onScanDocument,
+                      style: OutlinedButton.styleFrom(foregroundColor: AppColors.primaryLight),
+                      icon: const Icon(Icons.document_scanner_outlined, size: 18),
+                      label: const Text('Scan Dokumen'),
+                    ),
+                  ),
               ],
             ),
           ],

@@ -81,6 +81,15 @@ class AppLocalizationsEn extends AppLocalizations {
   String get localeSpanish => 'Español';
 
   @override
+  String get localeGerman => 'German';
+
+  @override
+  String get localeFrench => 'French';
+
+  @override
+  String get localePolish => 'Polish';
+
+  @override
   String get about => 'About';
 
   @override
@@ -99,7 +108,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get reset => 'Reset';
 
   @override
-  String get kominfoGuide => 'Kominfo Guide';
+  String get kominfoGuide => 'ID Safety Guide';
 
   @override
   String get history => 'Audit Log History';
@@ -115,7 +124,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get resetWarningBody =>
-      'Your watermark settings will be restored to Kominfo defaults.';
+      'Your watermark settings will be restored to recommended defaults.';
 
   @override
   String get aboutApp => 'About App';
@@ -140,7 +149,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get preferencesReset =>
-      'Preferences successfully reset to Kominfo recommendations.';
+      'Preferences successfully reset to recommended defaults.';
 
   @override
   String get guideRules => '4 Watermark Rules of Thumb';
@@ -171,7 +180,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get guideRule4Desc =>
-      'A wet signature is your most important biometric asset. If the verifier only needs your NIK and name, cover your signature to prevent document forgery.';
+      'A wet signature is your most important biometric asset. If the verifier only needs your ID number and name, cover your signature to prevent document forgery.';
 
   @override
   String get warningRejectTitle =>
@@ -179,7 +188,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get warningRejectDesc =>
-      'If any party or application insists on requesting a plain e-KTP photo without a watermark even when the transaction purpose is clear, you should suspect their intentions and consider canceling the transaction.';
+      'If any party or application insists on requesting a plain ID card photo without a watermark even when the transaction purpose is clear, you should suspect their intentions and consider canceling the transaction.';
 
   @override
   String get verifiedOfficial => '★ OFFICIALLY VERIFIED ★';
@@ -243,7 +252,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get configResetKominfo =>
-      'Configuration reset to Kominfo recommended standards.';
+      'Configuration reset to recommended standards.';
 
   @override
   String get bannerUuPdp =>
@@ -624,7 +633,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get protectDigitalIdDesc =>
-      'Ministry of Communication and PDP Law No. 27/2022 require caution when sharing ID card photos to avoid unauthorized loan collaterals or fictitious account openings.';
+      'Data protection regulations and privacy best practices require caution when sharing ID card photos to avoid unauthorized loan collateral or fictitious account openings.';
 
   @override
   String get safeSharingChecklist => 'Safe Checklist Before Sending ID Card';
@@ -932,7 +941,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get patternDiagonalBandDesc =>
-      'One thick diagonal line across the centre of the document (Kominfo recommended)';
+      'One thick diagonal line across the centre of the document (Recommended)';
 
   @override
   String get patternRepeatedGrid => 'Repeated Grid';
@@ -1200,7 +1209,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get pdfComplianceNote =>
-      'In line with Personal Data Protection principles (Law No. 27/2022)';
+      'In line with Personal Data Protection best practices';
 
   @override
   String get pdfOnDevice => '100% On-Device';
@@ -1231,7 +1240,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get presetBankUpdate => 'Bank Customer Data Update';
 
   @override
-  String get presetFintech => 'OJK-Licensed Fintech / Lending';
+  String get presetFintech => 'Licensed Fintech / Lending';
 
   @override
   String get presetPaylater => 'Paylater / Credit Card Activation';
@@ -1249,7 +1258,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get presetHotel => 'Hotel / Villa / Boarding Check-In';
 
   @override
-  String get presetTelco => 'Prepaid SIM Registration';
+  String get presetTelco => 'Mobile Plan / SIM Registration';
 
   @override
   String get presetSimReplace => 'Lost / Damaged SIM Replacement';
@@ -1261,19 +1270,19 @@ class AppLocalizationsEn extends AppLocalizations {
   String get presetKpr => 'Mortgage / Property Application';
 
   @override
-  String get presetInvestment => 'IDX Stock Securities Account';
+  String get presetInvestment => 'Stock Brokerage / Securities Account';
 
   @override
-  String get presetCrypto => 'Bappebti Crypto Account Verification';
+  String get presetCrypto => 'Crypto Exchange Verification';
 
   @override
   String get presetEcommerce => 'Marketplace Merchant Verification';
 
   @override
-  String get presetBpjs => 'BPJS JHT / Balance Claim';
+  String get presetBpjs => 'Social Security / Pension Claim';
 
   @override
-  String get presetGovKelurahan => 'Civil Registry / Village Office';
+  String get presetGovKelurahan => 'Civil Registry / Municipal Office';
 
   @override
   String get presetGlobalKyc => 'International KYC Verification';
@@ -1367,7 +1376,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get redactionWeakWarning =>
-      'Blur and mosaic can sometimes be undone on small text such as an ID number. Use Blackout for the NIK.';
+      'Blur and mosaic can sometimes be undone on small text such as an ID number. Use Blackout for the ID number.';
 
   @override
   String get historyEntryDeleted => 'Entry removed';

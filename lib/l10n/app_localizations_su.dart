@@ -81,6 +81,15 @@ class AppLocalizationsSu extends AppLocalizations {
   String get localeSpanish => 'Basa Spanyol';
 
   @override
+  String get localeGerman => 'Basa Jérman';
+
+  @override
+  String get localeFrench => 'Basa Perancis';
+
+  @override
+  String get localePolish => 'Basa Polandia';
+
+  @override
   String get about => 'Ngeunaan';
 
   @override

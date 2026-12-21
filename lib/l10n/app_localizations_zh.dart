@@ -81,6 +81,15 @@ class AppLocalizationsZh extends AppLocalizations {
   String get localeSpanish => '西班牙语';
 
   @override
+  String get localeGerman => '德语';
+
+  @override
+  String get localeFrench => '法语';
+
+  @override
+  String get localePolish => '波兰语';
+
+  @override
   String get about => '关于';
 
   @override
@@ -99,7 +108,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get reset => '重置';
 
   @override
-  String get kominfoGuide => 'Kominfo指南';
+  String get kominfoGuide => '证件安全指南';
 
   @override
   String get history => '审计日志';
@@ -231,7 +240,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get resetWatermarkTooltip => '重置水印';
 
   @override
-  String get configResetKominfo => '配置已重置为通信部推荐的标准。';
+  String get configResetKominfo => '配置已重置为推荐标准。';
 
   @override
   String get bannerUuPdp => '分享证件照片前：写明具体用途和日期，并遮住对方不需要的信息。';
@@ -587,7 +596,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get protectDigitalIdDesc =>
-      '通信与信息技术部及个人数据保护法规定，在分享身份证照片时必须保持谨慎，以防被用于非法网贷担保或虚假账户开户。';
+      '数据保护法规和隐私最佳实践要求在分享身份证照片时保持谨慎，以防被用于非法网贷担保或虚假账户开户。';
 
   @override
   String get safeSharingChecklist => '发送身份证前的安全检查清单';
@@ -869,7 +878,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get patternDiagonalBand => '斜向条带';
 
   @override
-  String get patternDiagonalBandDesc => '一条粗斜线横跨文件中央（Kominfo 推荐）';
+  String get patternDiagonalBandDesc => '一条粗斜线横跨文件中央（推荐）';
 
   @override
   String get patternRepeatedGrid => '重复网格';
@@ -1112,7 +1121,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get pdfHeader => 'IDMARK — 带水印的身份文件';
 
   @override
-  String get pdfComplianceNote => '符合个人数据保护原则（第 27/2022 号法律）';
+  String get pdfComplianceNote => '符合个人数据保护原则';
 
   @override
   String get pdfOnDevice => '100% 本地处理';
@@ -1143,7 +1152,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get presetBankUpdate => '银行客户资料更新';
 
   @override
-  String get presetFintech => 'OJK 持牌金融科技／借贷';
+  String get presetFintech => '持牌金融科技／借贷';
 
   @override
   String get presetPaylater => '先享后付／信用卡开通';
@@ -1173,16 +1182,16 @@ class AppLocalizationsZh extends AppLocalizations {
   String get presetKpr => '房贷／房产申请';
 
   @override
-  String get presetInvestment => 'IDX 股票证券账户';
+  String get presetInvestment => '股票证券账户';
 
   @override
-  String get presetCrypto => 'Bappebti 加密账户验证';
+  String get presetCrypto => '加密交易平台账户验证';
 
   @override
   String get presetEcommerce => '电商平台商家验证';
 
   @override
-  String get presetBpjs => 'BPJS 公积金／余额提取';
+  String get presetBpjs => '社保／公积金提取';
 
   @override
   String get presetGovKelurahan => '户籍／街道办事处事务';
@@ -1267,7 +1276,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get redactionDragHint => '在照片上拖动方框即可移动，拖动角上的圆点可调整大小。';
 
   @override
-  String get redactionWeakWarning => '对于身份证号等小字，模糊和马赛克有时可被还原。NIK 请使用涂黑。';
+  String get redactionWeakWarning => '对于身份证号等小字，模糊和马赛克有时可被还原。证件号请使用涂黑。';
 
   @override
   String get historyEntryDeleted => '已删除记录';

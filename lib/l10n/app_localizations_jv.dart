@@ -81,6 +81,15 @@ class AppLocalizationsJv extends AppLocalizations {
   String get localeSpanish => 'Basa Spanyol';
 
   @override
+  String get localeGerman => 'Basa Jerman';
+
+  @override
+  String get localeFrench => 'Basa Prancis';
+
+  @override
+  String get localePolish => 'Basa Polandia';
+
+  @override
   String get about => 'Babagan';
 
   @override

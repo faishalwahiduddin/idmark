@@ -21,6 +21,12 @@ String languageName(String code, AppLocalizations l10n) {
       return l10n.localeJapanese;
     case 'es':
       return l10n.localeSpanish;
+    case 'de':
+      return l10n.localeGerman;
+    case 'fr':
+      return l10n.localeFrench;
+    case 'pl':
+      return l10n.localePolish;
     default:
       return code;
   }

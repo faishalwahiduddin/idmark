@@ -81,6 +81,15 @@ class AppLocalizationsId extends AppLocalizations {
   String get localeSpanish => 'Español';
 
   @override
+  String get localeGerman => 'Deutsch';
+
+  @override
+  String get localeFrench => 'Français';
+
+  @override
+  String get localePolish => 'Polski';
+
+  @override
   String get about => 'Tentang';
 
   @override

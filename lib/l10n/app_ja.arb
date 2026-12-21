@@ -1,4 +1,5 @@
 {
+  "@@locale": "ja",
   "appName": "IDMark",
   "appDescription": "安全なID透かし",
   "tabWatermark": "透かし",
@@ -23,13 +24,16 @@
   "localeChinese": "中国語",
   "localeJapanese": "日本語",
   "localeSpanish": "スペイン語",
+  "localeGerman": "ドイツ語",
+  "localeFrench": "フランス語",
+  "localePolish": "ポーランド語",
   "about": "約",
   "cancel": "キャンセル",
   "save": "保存",
   "delete": "削除",
   "edit": "編集",
   "reset": "リセット",
-  "kominfoGuide": "Kominfoガイド",
+  "kominfoGuide": "身分証安全ガイド",
   "history": "履歴ログ",
   "presets": "ユーザープリセット",
   "resetDefaults": "デフォルトにリセット",
@@ -62,25 +66,80 @@
   "autoStripExif": "EXIFを削除",
   "autoStripExifDesc": "GPS位置データを削除",
   "historySubtitle": "{count} 件の記録が保存されました",
+  "@historySubtitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "presetsSubtitle": "{count} 個のテンプレートが保存されました",
-  "@@locale": "ja",
+  "@presetsSubtitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "selectImageFirst": "最初に身分証明書の写真を選択または撮影してください。",
   "checkConfigError": "設定を確認してください: {error}",
+  "@checkConfigError": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
   "watermarkDone": "透かし完了！",
   "watermarkDoneDesc": "身分証明書は、100%デバイス上の完全な解像度の透かしと永続的な墨消しで正常に保護されました。",
   "hashCopied": "整合性ハッシュをクリップボードにコピーしました！",
   "close": "閉じる",
   "share": "共有",
   "resetWatermarkTooltip": "透かしをリセット",
-  "configResetKominfo": "設定が通信省の推奨標準にリセットされました。",
+  "configResetKominfo": "設定が推奨標準にリセットされました。",
   "bannerUuPdp": "身分証の写真を共有する前に、具体的な目的と日付を入れ、相手に不要な情報を隠しましょう。",
   "sensorBoxAdded": "墨消しボックス「{label}」が追加されました。",
+  "@sensorBoxAdded": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      }
+    }
+  },
   "processingOnDevice": "端末上でドキュメントを処理中...",
   "saveDocument": "ドキュメントを保存 ({format})",
+  "@saveDocument": {
+    "placeholders": {
+      "format": {
+        "type": "String"
+      }
+    }
+  },
   "shareDirect": "直接共有",
   "failedToExport": "ドキュメントのエクスポートに失敗しました: {error}",
+  "@failedToExport": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
   "shareSubject": "透かし入り身分証明書 - {purpose}",
+  "@shareSubject": {
+    "placeholders": {
+      "purpose": {
+        "type": "String"
+      }
+    }
+  },
   "shareText": "IDMarkで安全に透かしを入れた身分証明書 ({purpose}) • 100% デバイス上",
+  "@shareText": {
+    "placeholders": {
+      "purpose": {
+        "type": "String"
+      }
+    }
+  },
   "watermarkConfigTitle": "透かし設定",
   "sensorMaskTab": "墨消し / マスク",
   "privacyExifTab": "プライバシーとEXIF",
@@ -107,7 +166,21 @@
   "deleteSensorTooltip": "墨消しを削除",
   "sensorTypeLabel": "墨消しタイプ:",
   "positionX": "X位置 ({percent}%)",
+  "@positionX": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
   "positionY": "Y位置 ({percent}%)",
+  "@positionY": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
   "privacyComplianceIndex": "保護チェックリスト",
   "complianceChecklistTitle": "共有する前に:",
   "checkPurposeTitle": "具体的な使用目的",
@@ -123,9 +196,26 @@
   "chooseExportFormat": "出力ドキュメント形式を選択:",
   "jpegCompressionQuality": "JPEG圧縮品質",
   "protectionGrade": "保護等級 {grade} ({score}%)",
+  "@protectionGrade": {
+    "placeholders": {
+      "grade": {
+        "type": "String"
+      },
+      "score": {
+        "type": "int"
+      }
+    }
+  },
   "viewingOriginal": "元画像を表示中",
   "holdToCompare": "長押し: 比較",
   "activeWatermarkWithCount": "透かし適用中 ({count}箇所の墨消し)",
+  "@activeWatermarkWithCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "activeWatermarkPreview": "アクティブな透かしプレビュー",
   "changePhoto": "写真を変更",
   "deleteImage": "画像を削除",
@@ -138,12 +228,33 @@
   "clearAllHistoryTooltip": "すべての履歴を消去",
   "localPrivacyAuditLog": "ローカルプライバシー監査ログ",
   "localPrivacyAuditLogDesc": "合計 {count} 件の文書が端末内で100%安全に処理されました。この記録はお使いの端末にのみ保存されます。",
+  "@localPrivacyAuditLogDesc": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "searchHistoryHint": "ドキュメントの目的履歴を検索...",
   "noWatermarkedDocsYet": "透かし入り文書はまだありません",
   "noWatermarkedDocsDesc": "透かしを入れてエクスポートしたドキュメントの監査ログがここに記録されます。",
   "noHistoryFound": "検索に一致する履歴は見つかりませんでした。",
   "scoreLabel": "スコア {score}%",
+  "@scoreLabel": {
+    "placeholders": {
+      "score": {
+        "type": "int"
+      }
+    }
+  },
   "sensitiveSensorsCount": "{count} 箇所の墨消し",
+  "@sensitiveSensorsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "exifSanitized": "EXIF消去済み",
   "sha256Copied": "SHA-256ハッシュをクリップボードにコピーしました！",
   "clearHistoryConfirmTitle": "すべての履歴を消去しますか？",
@@ -155,14 +266,35 @@
   "officialTemplateDesc": "銀行や求人応募用の標準テンプレートを選択するか、デバイスに保存される独自のカスタムプリセットを作成します。",
   "searchTemplateHint": "テンプレートを検索（銀行、ローン、HR、住宅ローン、レンタル）...",
   "showingTemplatesCount": "{count} 件のテンプレートを表示中",
+  "@showingTemplatesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "createCustom": "カスタム作成",
   "noTemplatesFound": "条件に一致するテンプレートは見つかりませんでした。",
   "customBadge": "カスタム",
   "deleteCustomPresetTooltip": "カスタムプリセットを削除",
   "activeBadge": "アクティブ",
   "patternInfo": "パターン: {pattern}",
+  "@patternInfo": {
+    "placeholders": {
+      "pattern": {
+        "type": "String"
+      }
+    }
+  },
   "usePreset": "プリセットを使用",
   "presetApplied": "プリセット「{title}」が適用されました！",
+  "@presetApplied": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
   "createNewCustomPreset": "新しいカスタムプリセットを作成",
   "presetName": "プリセット名",
   "presetNameHint": "例：奨学金申請確認",
@@ -175,13 +307,34 @@
   "stampPattern": "スタンプパターン",
   "savePreset": "プリセットを保存",
   "customPresetSaved": "カスタムプリセット「{title}」が保存されました！",
+  "@customPresetSaved": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
   "deletePresetConfirmTitle": "プリセットを削除しますか？",
   "deletePresetConfirmBody": "プリセット「{title}」はローカルテンプレートリストから削除されます。",
+  "@deletePresetConfirmBody": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
   "presetDeletedSuccess": "プリセットが削除されました。",
   "protectDigitalId": "デジタルIDを保護",
-  "protectDigitalIdDesc": "通信情報省および個人情報保護法は、不正なオンラインローンの担保や架空口座の開設を防ぐため、身分証の写真を共有する際には注意を払うよう求めています。",
+  "protectDigitalIdDesc": "個人情報保護法およびプライバシー保護の観点から、不正なオンラインローンの担保や架空口座の開設を防ぐため、身分証の写真を共有する際には注意を払う必要があります。",
   "safeSharingChecklist": "身分証送信前の安全チェックリスト",
   "checklistDoneCount": "{count} / 5 完了",
+  "@checklistDoneCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "checkItem1": "機関名・受取人名が透かしに明記されている",
   "checkItem2": "スタンプに最新の取引日が含まれている",
   "checkItem3": "切り取られないように透かしがテキストデータに重なっている",
@@ -197,156 +350,6 @@
   "appLabel": "アプリ",
   "officialKominfoGuide": "身分証写真の安全ガイド",
   "privacyAndSettings": "プライバシーと設定",
-  "@historySubtitle": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "@presetsSubtitle": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "@checkConfigError": {
-    "placeholders": {
-      "error": {
-        "type": "String"
-      }
-    }
-  },
-  "@sensorBoxAdded": {
-    "placeholders": {
-      "label": {
-        "type": "String"
-      }
-    }
-  },
-  "@saveDocument": {
-    "placeholders": {
-      "format": {
-        "type": "String"
-      }
-    }
-  },
-  "@failedToExport": {
-    "placeholders": {
-      "error": {
-        "type": "String"
-      }
-    }
-  },
-  "@shareSubject": {
-    "placeholders": {
-      "purpose": {
-        "type": "String"
-      }
-    }
-  },
-  "@shareText": {
-    "placeholders": {
-      "purpose": {
-        "type": "String"
-      }
-    }
-  },
-  "@positionX": {
-    "placeholders": {
-      "percent": {
-        "type": "int"
-      }
-    }
-  },
-  "@positionY": {
-    "placeholders": {
-      "percent": {
-        "type": "int"
-      }
-    }
-  },
-  "@protectionGrade": {
-    "placeholders": {
-      "grade": {
-        "type": "String"
-      },
-      "score": {
-        "type": "int"
-      }
-    }
-  },
-  "@activeWatermarkWithCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "@localPrivacyAuditLogDesc": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "@scoreLabel": {
-    "placeholders": {
-      "score": {
-        "type": "int"
-      }
-    }
-  },
-  "@sensitiveSensorsCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "@showingTemplatesCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "@patternInfo": {
-    "placeholders": {
-      "pattern": {
-        "type": "String"
-      }
-    }
-  },
-  "@presetApplied": {
-    "placeholders": {
-      "title": {
-        "type": "String"
-      }
-    }
-  },
-  "@customPresetSaved": {
-    "placeholders": {
-      "title": {
-        "type": "String"
-      }
-    }
-  },
-  "@deletePresetConfirmBody": {
-    "placeholders": {
-      "title": {
-        "type": "String"
-      }
-    }
-  },
-  "@checklistDoneCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "appLanguage": "アプリの言語",
   "timezone": "タイムゾーン",
   "timezoneAuto": "自動（デバイスに準拠）",
@@ -447,7 +450,7 @@
   "themeMode": "テーマモード",
   "identity": "身元",
   "patternDiagonalBand": "斜めバンド",
-  "patternDiagonalBandDesc": "書類中央を横切る太い斜線（Kominfo 推奨）",
+  "patternDiagonalBandDesc": "書類中央を横切る太い斜線（推奨）",
   "patternRepeatedGrid": "繰り返しグリッド",
   "patternRepeatedGridDesc": "写真全体に文字を繰り返し、最大限に保護",
   "patternBottomBar": "下部バー",
@@ -585,7 +588,7 @@
   },
   "defaultWatermarkText": "本人確認のみに使用",
   "pdfHeader": "IDMARK — 透かし入り身分証書類",
-  "pdfComplianceNote": "個人データ保護原則に準拠（法律第27/2022号）",
+  "pdfComplianceNote": "個人データ保護の原則に準拠",
   "pdfOnDevice": "100% 端末内",
   "pdfPurposeLabel": "使用目的：",
   "pdfDateLabel": "取引日：{date}",
@@ -608,7 +611,7 @@
   "catEcommerce": "EC",
   "presetBank": "銀行口座開設",
   "presetBankUpdate": "銀行顧客情報の更新",
-  "presetFintech": "OJK認可のフィンテック／融資",
+  "presetFintech": "認可済みフィンテック／融資",
   "presetPaylater": "後払い・クレジットカード有効化",
   "presetJob": "求人応募",
   "presetHrOnboarding": "新入社員の受け入れ",
@@ -618,10 +621,10 @@
   "presetSimReplace": "SIMカードの再発行（紛失・破損）",
   "presetKredit": "リース・マルチファイナンス申込",
   "presetKpr": "住宅ローン・不動産申込",
-  "presetInvestment": "IDX株式証券口座",
-  "presetCrypto": "Bappebti暗号資産口座の認証",
+  "presetInvestment": "証券・株式口座の開設",
+  "presetCrypto": "暗号資産取引所の本人確認",
   "presetEcommerce": "マーケットプレイス出品者認証",
-  "presetBpjs": "BPJS 年金・残高請求",
+  "presetBpjs": "社会保険・年金請求",
   "presetGovKelurahan": "住民登録・役所手続き",
   "presetGlobalKyc": "国際KYC認証",
   "defaultInternalSubtext": "社内書類専用",
@@ -647,7 +650,7 @@
   "redactionWidth": "幅 ({value}%)",
   "redactionHeight": "高さ ({value}%)",
   "redactionDragHint": "写真上のボックスをドラッグして移動します。角の点をドラッグするとサイズを変更できます。",
-  "redactionWeakWarning": "ぼかしやモザイクは、ID番号のような小さな文字では復元される場合があります。NIKには黒塗りを使ってください。",
+  "redactionWeakWarning": "ぼかしやモザイクは、ID番号のような小さな文字では復元される場合があります。ID番号には黒塗りを使ってください。",
   "historyEntryDeleted": "記録を削除しました",
   "undo": "元に戻す",
   "deleteEntry": "記録を削除",

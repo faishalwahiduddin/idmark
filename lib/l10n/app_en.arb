@@ -1,4 +1,5 @@
 {
+  "@@locale": "en",
   "appName": "IDMark",
   "appDescription": "Secure ID & Document Watermark",
   "tabWatermark": "Watermark",
@@ -23,18 +24,21 @@
   "localeChinese": "中文",
   "localeJapanese": "日本語",
   "localeSpanish": "Español",
+  "localeGerman": "German",
+  "localeFrench": "French",
+  "localePolish": "Polish",
   "about": "About",
   "cancel": "Cancel",
   "save": "Save",
   "delete": "Delete",
   "edit": "Edit",
   "reset": "Reset",
-  "kominfoGuide": "Kominfo Guide",
+  "kominfoGuide": "ID Safety Guide",
   "history": "Audit Log History",
   "presets": "Custom User Presets",
   "resetDefaults": "Reset to Defaults",
   "resetWarningTitle": "Reset Preferences?",
-  "resetWarningBody": "Your watermark settings will be restored to Kominfo defaults.",
+  "resetWarningBody": "Your watermark settings will be restored to recommended defaults.",
   "aboutApp": "About App",
   "appVersion": "Version",
   "appDomain": "Domain",
@@ -42,7 +46,7 @@
   "appProvider": "Provider",
   "clearHistory": "Clear",
   "historyCleared": "Audit log history cleared.",
-  "preferencesReset": "Preferences successfully reset to Kominfo recommendations.",
+  "preferencesReset": "Preferences successfully reset to recommended defaults.",
   "guideRules": "4 Watermark Rules of Thumb",
   "guideRule1Title": "Write Agency Name & Specific Purpose",
   "guideRule1Desc": "Don't just write \"VERIFICATION\". Write completely like \"PT BANK ABC LOAN VERIFICATION\". This prevents others from using the photo elsewhere.",
@@ -51,9 +55,9 @@
   "guideRule3Title": "Position Diagonally Across the Document",
   "guideRule3Desc": "Place the watermark diagonally across the ID text semi-transparently. Do not place it in an empty area at the edge of the photo as criminals can easily crop it.",
   "guideRule4Title": "Censor Signatures & Sensitive Digits",
-  "guideRule4Desc": "A wet signature is your most important biometric asset. If the verifier only needs your NIK and name, cover your signature to prevent document forgery.",
+  "guideRule4Desc": "A wet signature is your most important biometric asset. If the verifier only needs your ID number and name, cover your signature to prevent document forgery.",
   "warningRejectTitle": "Beware: Parties Rejecting Watermarked Photos",
-  "warningRejectDesc": "If any party or application insists on requesting a plain e-KTP photo without a watermark even when the transaction purpose is clear, you should suspect their intentions and consider canceling the transaction.",
+  "warningRejectDesc": "If any party or application insists on requesting a plain ID card photo without a watermark even when the transaction purpose is clear, you should suspect their intentions and consider canceling the transaction.",
   "verifiedOfficial": "★ OFFICIALLY VERIFIED ★",
   "dateLabel": "DATE",
   "verifyIdentity": "IDENTITY VERIFICATION",
@@ -62,25 +66,80 @@
   "autoStripExif": "Auto strip EXIF",
   "autoStripExifDesc": "Remove GPS and camera metadata from photos before export",
   "historySubtitle": "{count} on-device export records saved",
+  "@historySubtitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "presetsSubtitle": "{count} custom templates saved",
-  "@@locale": "en",
+  "@presetsSubtitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "selectImageFirst": "Please select or take an ID card photo first.",
   "checkConfigError": "Check configuration: {error}",
+  "@checkConfigError": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
   "watermarkDone": "Watermark Completed!",
   "watermarkDoneDesc": "Your ID document has been successfully protected with full resolution watermark and permanent redaction 100% on-device.",
   "hashCopied": "Integrity hash copied to clipboard!",
   "close": "Close",
   "share": "Share",
   "resetWatermarkTooltip": "Reset Watermark",
-  "configResetKominfo": "Configuration reset to Kominfo recommended standards.",
+  "configResetKominfo": "Configuration reset to recommended standards.",
   "bannerUuPdp": "Before sharing an ID photo: add a specific purpose and the date, and cover data the recipient does not need.",
   "sensorBoxAdded": "Sensor box \"{label}\" added.",
+  "@sensorBoxAdded": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      }
+    }
+  },
   "processingOnDevice": "Processing Document On-Device...",
   "saveDocument": "Save Document ({format})",
+  "@saveDocument": {
+    "placeholders": {
+      "format": {
+        "type": "String"
+      }
+    }
+  },
   "shareDirect": "Share Directly",
   "failedToExport": "Failed to export document: {error}",
+  "@failedToExport": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
   "shareSubject": "Watermarked Identity Document - {purpose}",
+  "@shareSubject": {
+    "placeholders": {
+      "purpose": {
+        "type": "String"
+      }
+    }
+  },
   "shareText": "Secure watermarked identity document via IDMark ({purpose}) • 100% on-device",
+  "@shareText": {
+    "placeholders": {
+      "purpose": {
+        "type": "String"
+      }
+    }
+  },
   "watermarkConfigTitle": "Watermark Configuration",
   "sensorMaskTab": "Redact / Mask",
   "privacyExifTab": "Privacy & EXIF",
@@ -107,7 +166,21 @@
   "deleteSensorTooltip": "Delete Redaction",
   "sensorTypeLabel": "Redaction Type:",
   "positionX": "Position X ({percent}%)",
+  "@positionX": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
   "positionY": "Position Y ({percent}%)",
+  "@positionY": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
   "privacyComplianceIndex": "Protection Checklist",
   "complianceChecklistTitle": "Before you share:",
   "checkPurposeTitle": "Specific Purpose of Use",
@@ -123,9 +196,26 @@
   "chooseExportFormat": "Choose Output Document Format:",
   "jpegCompressionQuality": "JPEG Compression Quality",
   "protectionGrade": "Protection {grade} ({score}%)",
+  "@protectionGrade": {
+    "placeholders": {
+      "grade": {
+        "type": "String"
+      },
+      "score": {
+        "type": "int"
+      }
+    }
+  },
   "viewingOriginal": "Viewing Original",
   "holdToCompare": "Hold: Compare",
   "activeWatermarkWithCount": "{count, plural, =1{Active Watermark (1 redaction)} other{Active Watermark ({count} redactions)}}",
+  "@activeWatermarkWithCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "activeWatermarkPreview": "Active Watermark Preview",
   "changePhoto": "Change Photo",
   "deleteImage": "Delete Image",
@@ -138,12 +228,33 @@
   "clearAllHistoryTooltip": "Clear All History",
   "localPrivacyAuditLog": "Local Privacy Audit Log",
   "localPrivacyAuditLogDesc": "Total {count} documents have been safely stamped 100% on-device. This log is stored only on your device.",
+  "@localPrivacyAuditLogDesc": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "searchHistoryHint": "Search document purpose history...",
   "noWatermarkedDocsYet": "No Watermarked Documents Yet",
   "noWatermarkedDocsDesc": "Documents that you have watermarked and exported will have their audit logs recorded here.",
   "noHistoryFound": "No history found matching your search.",
   "scoreLabel": "Score {score}%",
+  "@scoreLabel": {
+    "placeholders": {
+      "score": {
+        "type": "int"
+      }
+    }
+  },
   "sensitiveSensorsCount": "{count, plural, =1{1 redaction} other{{count} redactions}}",
+  "@sensitiveSensorsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "exifSanitized": "EXIF Sanitized",
   "sha256Copied": "SHA-256 hash copied to clipboard!",
   "clearHistoryConfirmTitle": "Clear All History?",
@@ -155,14 +266,35 @@
   "officialTemplateDesc": "Choose banking or job application templates, or create personal custom presets saved on your device.",
   "searchTemplateHint": "Search templates (bank, loan, hr, mortgage, rental)...",
   "showingTemplatesCount": "Showing {count} templates",
+  "@showingTemplatesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "createCustom": "Create Custom",
   "noTemplatesFound": "No templates found matching the filter.",
   "customBadge": "Custom",
   "deleteCustomPresetTooltip": "Delete Custom Preset",
   "activeBadge": "Active",
   "patternInfo": "Pattern: {pattern}",
+  "@patternInfo": {
+    "placeholders": {
+      "pattern": {
+        "type": "String"
+      }
+    }
+  },
   "usePreset": "Use Preset",
   "presetApplied": "Preset \"{title}\" successfully applied!",
+  "@presetApplied": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
   "createNewCustomPreset": "Create New Custom Preset",
   "presetName": "Preset Name",
   "presetNameHint": "e.g.: Scholarship Verification",
@@ -175,13 +307,34 @@
   "stampPattern": "Stamp Pattern",
   "savePreset": "Save Preset",
   "customPresetSaved": "Custom preset \"{title}\" saved!",
+  "@customPresetSaved": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
   "deletePresetConfirmTitle": "Delete Preset?",
   "deletePresetConfirmBody": "Preset \"{title}\" will be removed from your local template list.",
+  "@deletePresetConfirmBody": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
   "presetDeletedSuccess": "Preset successfully deleted.",
   "protectDigitalId": "Protect Your Digital Identity",
-  "protectDigitalIdDesc": "Ministry of Communication and PDP Law No. 27/2022 require caution when sharing ID card photos to avoid unauthorized loan collaterals or fictitious account openings.",
+  "protectDigitalIdDesc": "Data protection regulations and privacy best practices require caution when sharing ID card photos to avoid unauthorized loan collateral or fictitious account openings.",
   "safeSharingChecklist": "Safe Checklist Before Sending ID Card",
   "checklistDoneCount": "{count} / 5 Completed",
+  "@checklistDoneCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "checkItem1": "Institution/recipient name clearly written on watermark",
   "checkItem2": "Latest transaction date included on the stamp",
   "checkItem3": "Watermark crosses over text data so it cannot be cropped",
@@ -197,156 +350,6 @@
   "appLabel": "Application",
   "officialKominfoGuide": "ID Photo Safety Guide",
   "privacyAndSettings": "Privacy & Settings",
-  "@historySubtitle": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "@presetsSubtitle": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "@checkConfigError": {
-    "placeholders": {
-      "error": {
-        "type": "String"
-      }
-    }
-  },
-  "@sensorBoxAdded": {
-    "placeholders": {
-      "label": {
-        "type": "String"
-      }
-    }
-  },
-  "@saveDocument": {
-    "placeholders": {
-      "format": {
-        "type": "String"
-      }
-    }
-  },
-  "@failedToExport": {
-    "placeholders": {
-      "error": {
-        "type": "String"
-      }
-    }
-  },
-  "@shareSubject": {
-    "placeholders": {
-      "purpose": {
-        "type": "String"
-      }
-    }
-  },
-  "@shareText": {
-    "placeholders": {
-      "purpose": {
-        "type": "String"
-      }
-    }
-  },
-  "@positionX": {
-    "placeholders": {
-      "percent": {
-        "type": "int"
-      }
-    }
-  },
-  "@positionY": {
-    "placeholders": {
-      "percent": {
-        "type": "int"
-      }
-    }
-  },
-  "@protectionGrade": {
-    "placeholders": {
-      "grade": {
-        "type": "String"
-      },
-      "score": {
-        "type": "int"
-      }
-    }
-  },
-  "@activeWatermarkWithCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "@localPrivacyAuditLogDesc": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "@scoreLabel": {
-    "placeholders": {
-      "score": {
-        "type": "int"
-      }
-    }
-  },
-  "@sensitiveSensorsCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "@showingTemplatesCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "@patternInfo": {
-    "placeholders": {
-      "pattern": {
-        "type": "String"
-      }
-    }
-  },
-  "@presetApplied": {
-    "placeholders": {
-      "title": {
-        "type": "String"
-      }
-    }
-  },
-  "@customPresetSaved": {
-    "placeholders": {
-      "title": {
-        "type": "String"
-      }
-    }
-  },
-  "@deletePresetConfirmBody": {
-    "placeholders": {
-      "title": {
-        "type": "String"
-      }
-    }
-  },
-  "@checklistDoneCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "appLanguage": "App Language",
   "timezone": "Time Zone",
   "@timezone": {
@@ -453,7 +456,7 @@
   "themeMode": "Theme Mode",
   "identity": "Identity",
   "patternDiagonalBand": "Diagonal Band",
-  "patternDiagonalBandDesc": "One thick diagonal line across the centre of the document (Kominfo recommended)",
+  "patternDiagonalBandDesc": "One thick diagonal line across the centre of the document (Recommended)",
   "patternRepeatedGrid": "Repeated Grid",
   "patternRepeatedGridDesc": "Repeating text across the whole photo for maximum protection",
   "patternBottomBar": "Bottom Bar",
@@ -591,7 +594,7 @@
   },
   "defaultWatermarkText": "FOR IDENTITY VERIFICATION ONLY",
   "pdfHeader": "IDMARK — WATERMARKED IDENTITY DOCUMENT",
-  "pdfComplianceNote": "In line with Personal Data Protection principles (Law No. 27/2022)",
+  "pdfComplianceNote": "In line with Personal Data Protection best practices",
   "pdfOnDevice": "100% On-Device",
   "pdfPurposeLabel": "Purpose of use: ",
   "pdfDateLabel": "Transaction date: {date}",
@@ -614,21 +617,21 @@
   "catEcommerce": "E-Commerce",
   "presetBank": "Bank Account Opening",
   "presetBankUpdate": "Bank Customer Data Update",
-  "presetFintech": "OJK-Licensed Fintech / Lending",
+  "presetFintech": "Licensed Fintech / Lending",
   "presetPaylater": "Paylater / Credit Card Activation",
   "presetJob": "Job Application",
   "presetHrOnboarding": "New Employee Onboarding",
   "presetRental": "Car / Motorbike Rental",
   "presetHotel": "Hotel / Villa / Boarding Check-In",
-  "presetTelco": "Prepaid SIM Registration",
+  "presetTelco": "Mobile Plan / SIM Registration",
   "presetSimReplace": "Lost / Damaged SIM Replacement",
   "presetKredit": "Leasing / Multifinance Application",
   "presetKpr": "Mortgage / Property Application",
-  "presetInvestment": "IDX Stock Securities Account",
-  "presetCrypto": "Bappebti Crypto Account Verification",
+  "presetInvestment": "Stock Brokerage / Securities Account",
+  "presetCrypto": "Crypto Exchange Verification",
   "presetEcommerce": "Marketplace Merchant Verification",
-  "presetBpjs": "BPJS JHT / Balance Claim",
-  "presetGovKelurahan": "Civil Registry / Village Office",
+  "presetBpjs": "Social Security / Pension Claim",
+  "presetGovKelurahan": "Civil Registry / Municipal Office",
   "presetGlobalKyc": "International KYC Verification",
   "defaultInternalSubtext": "FOR INTERNAL DOCUMENTS ONLY",
   "pdfLegalNotice": "LEGAL NOTICE: This copy of the identity document is valid and permitted only for the purpose stated above. Any other use constitutes a criminal offence of personal-data misuse.",
@@ -668,7 +671,7 @@
   "redactionWidth": "Width ({value}%)",
   "redactionHeight": "Height ({value}%)",
   "redactionDragHint": "Drag a box on the photo to move it. Drag its corner dot to resize.",
-  "redactionWeakWarning": "Blur and mosaic can sometimes be undone on small text such as an ID number. Use Blackout for the NIK.",
+  "redactionWeakWarning": "Blur and mosaic can sometimes be undone on small text such as an ID number. Use Blackout for the ID number.",
   "historyEntryDeleted": "Entry removed",
   "undo": "Undo",
   "deleteEntry": "Delete entry",

@@ -81,6 +81,15 @@ class AppLocalizationsJa extends AppLocalizations {
   String get localeSpanish => 'スペイン語';
 
   @override
+  String get localeGerman => 'ドイツ語';
+
+  @override
+  String get localeFrench => 'フランス語';
+
+  @override
+  String get localePolish => 'ポーランド語';
+
+  @override
   String get about => '約';
 
   @override
@@ -99,7 +108,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get reset => 'リセット';
 
   @override
-  String get kominfoGuide => 'Kominfoガイド';
+  String get kominfoGuide => '身分証安全ガイド';
 
   @override
   String get history => '履歴ログ';
@@ -232,7 +241,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get resetWatermarkTooltip => '透かしをリセット';
 
   @override
-  String get configResetKominfo => '設定が通信省の推奨標準にリセットされました。';
+  String get configResetKominfo => '設定が推奨標準にリセットされました。';
 
   @override
   String get bannerUuPdp => '身分証の写真を共有する前に、具体的な目的と日付を入れ、相手に不要な情報を隠しましょう。';
@@ -590,7 +599,7 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get protectDigitalIdDesc =>
-      '通信情報省および個人情報保護法は、不正なオンラインローンの担保や架空口座の開設を防ぐため、身分証の写真を共有する際には注意を払うよう求めています。';
+      '個人情報保護法およびプライバシー保護の観点から、不正なオンラインローンの担保や架空口座の開設を防ぐため、身分証の写真を共有する際には注意を払う必要があります。';
 
   @override
   String get safeSharingChecklist => '身分証送信前の安全チェックリスト';
@@ -872,7 +881,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get patternDiagonalBand => '斜めバンド';
 
   @override
-  String get patternDiagonalBandDesc => '書類中央を横切る太い斜線（Kominfo 推奨）';
+  String get patternDiagonalBandDesc => '書類中央を横切る太い斜線（推奨）';
 
   @override
   String get patternRepeatedGrid => '繰り返しグリッド';
@@ -1115,7 +1124,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get pdfHeader => 'IDMARK — 透かし入り身分証書類';
 
   @override
-  String get pdfComplianceNote => '個人データ保護原則に準拠（法律第27/2022号）';
+  String get pdfComplianceNote => '個人データ保護の原則に準拠';
 
   @override
   String get pdfOnDevice => '100% 端末内';
@@ -1146,7 +1155,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get presetBankUpdate => '銀行顧客情報の更新';
 
   @override
-  String get presetFintech => 'OJK認可のフィンテック／融資';
+  String get presetFintech => '認可済みフィンテック／融資';
 
   @override
   String get presetPaylater => '後払い・クレジットカード有効化';
@@ -1176,16 +1185,16 @@ class AppLocalizationsJa extends AppLocalizations {
   String get presetKpr => '住宅ローン・不動産申込';
 
   @override
-  String get presetInvestment => 'IDX株式証券口座';
+  String get presetInvestment => '証券・株式口座の開設';
 
   @override
-  String get presetCrypto => 'Bappebti暗号資産口座の認証';
+  String get presetCrypto => '暗号資産取引所の本人確認';
 
   @override
   String get presetEcommerce => 'マーケットプレイス出品者認証';
 
   @override
-  String get presetBpjs => 'BPJS 年金・残高請求';
+  String get presetBpjs => '社会保険・年金請求';
 
   @override
   String get presetGovKelurahan => '住民登録・役所手続き';
@@ -1272,7 +1281,7 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get redactionWeakWarning =>
-      'ぼかしやモザイクは、ID番号のような小さな文字では復元される場合があります。NIKには黒塗りを使ってください。';
+      'ぼかしやモザイクは、ID番号のような小さな文字では復元される場合があります。ID番号には黒塗りを使ってください。';
 
   @override
   String get historyEntryDeleted => '記録を削除しました';
