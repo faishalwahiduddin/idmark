@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -119,7 +121,7 @@ void main() {
     'FLOW-PRS-01-T08 menghapus preset yang sedang dipakai lewat dialog konfirmasi: cap tetap, daftar berkurang, tanpa galat',
     (tester) async {
       final c = await _pump(tester, const PresetsScreen(), AppTheme.lightTheme);
-      c.read(watermarkConfigProvider.notifier).applyPreset(_preset);
+      unawaited(c.read(watermarkConfigProvider.notifier).applyPreset(_preset));
       await tester.pumpAndSettle();
       await tester.tap(find.byIcon(Icons.delete_outline));
       await tester.pumpAndSettle();

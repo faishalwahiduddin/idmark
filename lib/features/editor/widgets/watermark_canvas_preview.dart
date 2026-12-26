@@ -26,7 +26,7 @@ class WatermarkCanvasPreview extends StatefulWidget {
   final VoidCallback onPickCamera;
   final VoidCallback? onScanDocument;
   final VoidCallback onClear;
-  final Function(RedactionPresetTarget)? onAddQuickRedaction;
+  final ValueChanged<RedactionPresetTarget>? onAddQuickRedaction;
 
   /// Enables drag-to-move / drag-corner-to-resize of redaction boxes.
   final ValueChanged<RedactionBox>? onUpdateRedaction;

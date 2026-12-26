@@ -103,7 +103,7 @@ class PlatformMlBridge {
   Future<List<RedactionBox>> _detectAndroidMlKit(Uint8List imageBytes) async {
     final tempDir = await getTemporaryDirectory();
     final tempFile = File(
-      '${tempDir.path}/idmark_ml_${DateTime.now().microsecondsSinceEpoch}.jpg',
+      '${tempDir.path}/idmark_ml_${AppTimeZone.nowUtc().microsecondsSinceEpoch}.jpg',
     );
     await tempFile.writeAsBytes(imageBytes, flush: true);
 

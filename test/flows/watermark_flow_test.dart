@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter_test/flutter_test.dart';
 import 'package:idmark/core/constants/app_constants.dart';
 import 'package:idmark/core/models/watermark_config.dart';
@@ -45,9 +47,9 @@ void main() {
     final c = containerWith(storage);
     addTearDown(c.dispose);
     final n = c.read(watermarkConfigProvider.notifier);
-    n.updatePattern(WatermarkPattern.repeatedGrid);
-    n.updateColorOption(WatermarkColorOption.blue);
-    n.updateOpacity(0.8);
+    unawaited(n.updatePattern(WatermarkPattern.repeatedGrid));
+    unawaited(n.updateColorOption(WatermarkColorOption.blue));
+    unawaited(n.updateOpacity(0.8));
     final reopened = containerWith(storage);
     addTearDown(reopened.dispose);
     final s = reopened.read(watermarkConfigProvider);
@@ -61,7 +63,7 @@ void main() {
     final c = containerWith(storage);
     addTearDown(c.dispose);
     final n = c.read(watermarkConfigProvider.notifier);
-    n.updateOpacity(0.6);
+    unawaited(n.updateOpacity(0.6));
     expect(() => n.updateOpacity(1.5), throwsArgumentError);
     expect(() => n.updateOpacity(0.05), throwsArgumentError);
     expect(c.read(watermarkConfigProvider).opacity, 0.6);

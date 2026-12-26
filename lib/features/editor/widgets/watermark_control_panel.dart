@@ -18,21 +18,21 @@ import '../../../core/ui/app_icon.dart';
 class WatermarkControlPanel extends StatefulWidget {
   final WatermarkConfig config;
   final tz.Location? zone;
-  final Function(String) onPurposeChanged;
-  final Function(DateTime) onDateChanged;
-  final Function(String) onSubtextChanged;
-  final Function(WatermarkPattern) onPatternChanged;
-  final Function(WatermarkColorOption) onColorChanged;
-  final Function(double) onOpacityChanged;
-  final Function(double) onFontSizeChanged;
-  final Function(double) onRotationChanged;
-  final Function(bool) onIncludeDateChanged;
-  final Function(RedactionBox) onAddRedaction;
-  final Function(String) onRemoveRedaction;
-  final Function(RedactionBox) onUpdateRedaction;
-  final Function(bool) onStripMetadataChanged;
-  final Function(ExportFormat) onExportFormatChanged;
-  final Function(int) onJpegQualityChanged;
+  final void Function(String) onPurposeChanged;
+  final void Function(DateTime) onDateChanged;
+  final void Function(String) onSubtextChanged;
+  final void Function(WatermarkPattern) onPatternChanged;
+  final void Function(WatermarkColorOption) onColorChanged;
+  final void Function(double) onOpacityChanged;
+  final void Function(double) onFontSizeChanged;
+  final void Function(double) onRotationChanged;
+  final void Function(bool) onIncludeDateChanged;
+  final void Function(RedactionBox) onAddRedaction;
+  final void Function(String) onRemoveRedaction;
+  final void Function(RedactionBox) onUpdateRedaction;
+  final void Function(bool) onStripMetadataChanged;
+  final void Function(ExportFormat) onExportFormatChanged;
+  final void Function(int) onJpegQualityChanged;
   final Future<void> Function()? onAutoDetectPii;
 
   const WatermarkControlPanel({

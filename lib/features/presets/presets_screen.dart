@@ -501,7 +501,7 @@ class _PresetsScreenState extends ConsumerState<PresetsScreen> {
     String? purposeErr;
     String? catErr;
 
-    showDialog(
+    showDialog<void>(
       context: context,
       builder: (ctx) => StatefulBuilder(
         // Dark-authored dialog: pin the dark theme so the inputs aren't
@@ -709,7 +709,7 @@ class _PresetsScreenState extends ConsumerState<PresetsScreen> {
 
   void _confirmDeletePreset(BuildContext context, WatermarkPreset preset) {
     final l10n = AppLocalizations.of(context)!;
-    showDialog(
+    showDialog<void>(
       context: context,
       builder: (ctx) => AlertDialog(
         backgroundColor: AppColors.bgSurface,

@@ -407,7 +407,7 @@ class _HistoryScreenState extends ConsumerState<HistoryScreen> {
 
   void _confirmClearHistory(BuildContext context) {
     final l10n = AppLocalizations.of(context)!;
-    showDialog(
+    showDialog<void>(
       context: context,
       builder: (ctx) => AlertDialog(
         backgroundColor: AppColors.bgSurface,

@@ -406,7 +406,7 @@ class SettingsScreen extends ConsumerWidget {
     final now = AppTimeZone.nowUtc();
     final current = ref.read(timezoneProvider);
     final device = ref.read(timezoneNameProvider);
-    showSpringSheet(
+    showSpringSheet<void>(
       context: context,
       builder: (ctx) {
         return _sheetSurface(ctx, SafeArea(
@@ -471,7 +471,7 @@ class SettingsScreen extends ConsumerWidget {
   }
 
   void _showLanguageModal(BuildContext context, WidgetRef ref, Locale currentLocale, AppLocalizations l10n) {
-    showSpringSheet(
+    showSpringSheet<void>(
       context: context,
       builder: (ctx) {
         return _sheetSurface(ctx, SafeArea(

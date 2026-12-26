@@ -45,10 +45,10 @@ void main() {
     final sub = c.listen(watermarkConfigProvider, (_, _) {});
     addTearDown(sub.close);
 
-    final dynamic notifier = c.read(watermarkConfigProvider.notifier);
+    final WatermarkConfigNotifier notifier =
+        c.read(watermarkConfigProvider.notifier);
     var finished = false;
-    final write = (notifier.updateOpacity(0.5) as Future<void>)
-        .then((_) => finished = true);
+    final write = notifier.updateOpacity(0.5).then((_) => finished = true);
 
     // The write is gated, so the caller's future must still be pending. A
     // fire-and-forget mutator would hand back nothing at all.
@@ -72,7 +72,8 @@ void main() {
     final c = containerWith(failing);
     addTearDown(c.dispose);
 
-    final dynamic notifier = c.read(watermarkConfigProvider.notifier);
+    final WatermarkConfigNotifier notifier =
+        c.read(watermarkConfigProvider.notifier);
     await expectLater(
       notifier.updateOpacity(0.4),
       throwsA(isA<ArgumentError>()),

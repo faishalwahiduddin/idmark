@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:convert';
 
 import 'package:flutter/material.dart';
@@ -47,11 +48,11 @@ void main() {
     final n = c.read(watermarkConfigProvider.notifier);
     const a = RedactionBox(id: 'a', label: 'NIK', type: RedactionType.blackout, left: 0.1, top: 0.1, width: 0.3, height: 0.1);
     const b = RedactionBox(id: 'b', label: 'TTD', type: RedactionType.mosaic, left: 0.6, top: 0.6, width: 0.3, height: 0.2);
-    n.addRedaction(a);
-    n.addRedaction(b);
-    n.removeRedaction('a');
+    unawaited(n.addRedaction(a));
+    unawaited(n.addRedaction(b));
+    unawaited(n.removeRedaction('a'));
     expect(storage.loadConfig().redactions.map((r) => r.id), ['b']);
-    n.clearRedactions();
+    unawaited(n.clearRedactions());
     expect(storage.loadConfig().redactions, isEmpty);
 
     final corrupt = await freshStorage({
@@ -81,7 +82,7 @@ void main() {
     expect(list.map((p) => p.title), ['Rental Baru', 'Kos']);
     expect(c.read(allPresetsProvider).first.title, 'Rental Baru');
 
-    c.read(watermarkConfigProvider.notifier).applyPreset(list.first);
+    unawaited(c.read(watermarkConfigProvider.notifier).applyPreset(list.first));
     final cfg = c.read(watermarkConfigProvider);
     expect(cfg.purpose, 'VERIFIKASI SEWA MOBIL');
     expect(cfg.pattern, WatermarkPattern.cornerStamp);

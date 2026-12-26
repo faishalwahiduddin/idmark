@@ -321,7 +321,7 @@ class _EditorScreenState extends ConsumerState<EditorScreen> {
     final hash = file.sha256;
     final config = file.config;
     final loc = ref.read(timezoneLocationProvider);
-    showDialog(
+    showDialog<void>(
       context: context,
       builder: (ctx) => AlertDialog(
         backgroundColor: AppColors.bgSurface,
