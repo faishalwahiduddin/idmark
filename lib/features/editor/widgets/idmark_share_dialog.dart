@@ -202,10 +202,14 @@ class _IdmarkShareDialogState extends State<IdmarkShareDialog> {
           );
         }
       } else {
-        // ignore: deprecated_member_use
-        await Share.shareXFiles([
-          XFile.fromData(bytes, mimeType: 'image/png', name: filename),
-        ], text: _buildShareText(l10n));
+        await SharePlus.instance.share(
+          ShareParams(
+            files: [
+              XFile.fromData(bytes, mimeType: 'image/png', name: filename),
+            ],
+            text: _buildShareText(l10n),
+          ),
+        );
       }
     } catch (e) {
       if (mounted) {

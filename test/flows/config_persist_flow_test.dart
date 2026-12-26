@@ -10,8 +10,7 @@ import 'harness.dart';
 
 /// Storage whose config write stays pending until the test releases the gate.
 class _GatedStorage extends LocalStorageService {
-  // ignore: use_super_parameters — the super constructor's field is private.
-  _GatedStorage(SharedPreferences prefs, this.gate) : super(prefs);
+  _GatedStorage(super.prefs, this.gate);
 
   final Completer<bool> gate;
 
@@ -24,8 +23,7 @@ class _GatedStorage extends LocalStorageService {
 
 /// Storage whose config write always fails, as a full/blocked disk would.
 class _FailingSaveStorage extends LocalStorageService {
-  // ignore: use_super_parameters — the super constructor's field is private.
-  _FailingSaveStorage(SharedPreferences prefs) : super(prefs);
+  _FailingSaveStorage(super.prefs);
 
   @override
   Future<bool> saveConfig(WatermarkConfig config) async {
