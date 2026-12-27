@@ -137,12 +137,12 @@ class _HistoryScreenState extends ConsumerState<HistoryScreen> {
         child: Column(
           children: [
             MascotSceneBox(
-              size: 112,
+              size: MediaQuery.sizeOf(context).height < 500 ? 108 : 160,
               accentColor: AppColors.primaryLight,
               mascot: Image.asset(
                 'assets/mascot/pose-empty.png',
-                width: 96,
-                height: 96,
+                width: MediaQuery.sizeOf(context).height < 500 ? 92 : 138,
+                height: MediaQuery.sizeOf(context).height < 500 ? 92 : 138,
                 fit: BoxFit.contain,
                 errorBuilder: (context, error, stackTrace) => Container(
                   padding: const EdgeInsets.all(20),
