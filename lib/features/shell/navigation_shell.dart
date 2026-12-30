@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:go_router/go_router.dart';
-import '../../core/constants/app_colors.dart';
-import '../../core/ui/app_icon.dart';
-import '../../core/ui/glass_bar.dart';
+
+import '../../core/ui/branded_bottom_nav.dart';
 import '../../l10n/app_localizations.dart';
 
 class NavigationShell extends StatelessWidget {
@@ -14,6 +14,7 @@ class NavigationShell extends StatelessWidget {
   });
 
   void _onTap(int index) {
+    HapticFeedback.selectionClick();
     navigationShell.goBranch(
       index,
       initialLocation: index == navigationShell.currentIndex,
@@ -23,52 +24,45 @@ class NavigationShell extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
-
-    final isDark = Theme.of(context).brightness == Brightness.dark;
-    final navSurface = isDark ? AppColors.bgSurface : Colors.white;
+    final isId = Localizations.localeOf(context).languageCode == 'id';
 
     return Scaffold(
-      extendBody: true,
+      extendBody: false,
       body: navigationShell,
-      bottomNavigationBar: GlassBar(
-        borderSide: BarBorderSide.top,
-        color: navSurface,
-        opacity: isDark ? 0.82 : 0.76,
-        blurSigma: 20,
-        child: NavigationBar(
-          backgroundColor: Colors.transparent,
-          surfaceTintColor: Colors.transparent,
-          elevation: 0,
-          selectedIndex: navigationShell.currentIndex,
-          onDestinationSelected: _onTap,
-          destinations: [
-            NavigationDestination(
-              icon: const AppIcon('nav_watermark'),
-              selectedIcon: const AppIcon('nav_watermark_active', color: AppColors.primaryLight),
-              label: l10n?.tabWatermark ?? 'Watermark',
-            ),
-            NavigationDestination(
-              icon: const AppIcon('nav_preset'),
-              selectedIcon: const AppIcon('nav_preset_active', color: AppColors.primaryLight),
-              label: l10n?.tabPreset ?? 'Preset',
-            ),
-            NavigationDestination(
-              icon: const AppIcon('nav_history'),
-              selectedIcon: const AppIcon('nav_history_active', color: AppColors.primaryLight),
-              label: l10n?.tabHistory ?? 'Riwayat',
-            ),
-            NavigationDestination(
-              icon: const AppIcon('nav_guide'),
-              selectedIcon: const AppIcon('nav_guide_active', color: AppColors.primaryLight),
-              label: l10n?.tabGuide ?? 'Panduan',
-            ),
-            NavigationDestination(
-              icon: const Icon(Icons.settings_outlined),
-              selectedIcon: const Icon(Icons.settings, color: AppColors.primaryLight),
-              label: l10n?.tabSettings ?? 'Pengaturan',
-            ),
-          ],
-        ),
+      bottomNavigationBar: BrandedBottomNav(
+        currentIndex: navigationShell.currentIndex,
+        onTap: _onTap,
+        style: NavSurfaceStyle.solidBrand,
+        brandColor: const Color(0xFF0F172A),
+        activePillColor: const Color(0xFF38BDF8),
+        activeContentColor: const Color(0xFF082F49),
+        items: [
+          BrandedNavItem(
+            icon: Icons.branding_watermark_outlined,
+            activeIcon: Icons.branding_watermark_rounded,
+            label: l10n?.tabWatermark ?? 'Watermark',
+          ),
+          BrandedNavItem(
+            icon: Icons.tune_outlined,
+            activeIcon: Icons.tune_rounded,
+            label: l10n?.tabPreset ?? 'Preset',
+          ),
+          BrandedNavItem(
+            icon: Icons.history_outlined,
+            activeIcon: Icons.history_rounded,
+            label: l10n?.tabHistory ?? (isId ? 'Riwayat' : 'History'),
+          ),
+          BrandedNavItem(
+            icon: Icons.menu_book_outlined,
+            activeIcon: Icons.menu_book_rounded,
+            label: l10n?.tabGuide ?? (isId ? 'Panduan' : 'Guide'),
+          ),
+          BrandedNavItem(
+            icon: Icons.settings_outlined,
+            activeIcon: Icons.settings_rounded,
+            label: l10n?.tabSettings ?? (isId ? 'Pengaturan' : 'Settings'),
+          ),
+        ],
       ),
     );
   }

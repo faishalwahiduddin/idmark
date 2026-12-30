@@ -48,13 +48,17 @@ class _KominfoGuideScreenState extends State<KominfoGuideScreen> {
                   children: [
                     const Icon(Icons.verified_outlined, color: Colors.white, size: 24),
                     const SizedBox(width: 10),
-                    Text(
-                      l10n.protectDigitalId,
-                      style: const TextStyle(
-                        fontSize: 17,
-                        fontWeight: FontWeight.w700,
-                        color: Colors.white,
-                        letterSpacing: -0.4,
+                    Expanded(
+                      child: Text(
+                        l10n.protectDigitalId,
+                        maxLines: 2,
+                        overflow: TextOverflow.ellipsis,
+                        style: const TextStyle(
+                          fontSize: 17,
+                          fontWeight: FontWeight.w700,
+                          color: Colors.white,
+                          letterSpacing: -0.4,
+                        ),
                       ),
                     ),
                   ],

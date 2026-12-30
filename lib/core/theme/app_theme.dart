@@ -5,6 +5,7 @@ class AppTheme {
   static ThemeData get lightTheme {
     return ThemeData(
       useMaterial3: true,
+      fontFamily: 'PlusJakartaSans',
       brightness: Brightness.light,
       scaffoldBackgroundColor: const Color(0xFFF8FAFC),
       dividerColor: const Color(0xFFE2E8F0),
@@ -15,15 +16,17 @@ class AppTheme {
         error: AppColors.danger,
       ),
       appBarTheme: const AppBarTheme(
-        backgroundColor: Colors.white,
-        foregroundColor: Color(0xFF0F172A),
+        backgroundColor: Color(0xFF0F172A),
+        foregroundColor: Colors.white,
+        iconTheme: IconThemeData(color: Colors.white),
+        actionsIconTheme: IconThemeData(color: Colors.white),
         elevation: 0,
         scrolledUnderElevation: 0,
         centerTitle: false,
         titleTextStyle: TextStyle(
           fontSize: 18,
           fontWeight: FontWeight.w700,
-          color: Color(0xFF0F172A),
+          color: Colors.white,
           letterSpacing: -0.4,
         ),
       ),
@@ -178,6 +181,7 @@ class AppTheme {
   static ThemeData get darkTheme {
     return ThemeData(
       useMaterial3: true,
+      fontFamily: 'PlusJakartaSans',
       brightness: Brightness.dark,
       scaffoldBackgroundColor: AppColors.bgDark,
       dividerColor: AppColors.border,
@@ -188,8 +192,10 @@ class AppTheme {
         error: AppColors.danger,
       ),
       appBarTheme: const AppBarTheme(
-        backgroundColor: AppColors.bgSurface,
+        backgroundColor: Color(0xFF090E1A),
         foregroundColor: Colors.white,
+        iconTheme: IconThemeData(color: Colors.white),
+        actionsIconTheme: IconThemeData(color: Colors.white),
         elevation: 0,
         scrolledUnderElevation: 0,
         centerTitle: false,

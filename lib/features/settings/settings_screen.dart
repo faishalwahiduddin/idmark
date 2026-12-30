@@ -72,12 +72,16 @@ class SettingsScreen extends ConsumerWidget {
                   children: [
                     const Icon(Icons.shield_outlined, color: AppColors.accent, size: 22),
                     const SizedBox(width: 10),
-                    Text(
-                      l10n.zeroServerTitle,
-                      style: const TextStyle(
-                        fontSize: 15,
-                        fontWeight: FontWeight.w700,
-                        color: Colors.white,
+                    Expanded(
+                      child: Text(
+                        l10n.zeroServerTitle,
+                        maxLines: 2,
+                        overflow: TextOverflow.ellipsis,
+                        style: const TextStyle(
+                          fontSize: 15,
+                          fontWeight: FontWeight.w700,
+                          color: Colors.white,
+                        ),
                       ),
                     ),
                   ],

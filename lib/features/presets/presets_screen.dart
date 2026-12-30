@@ -217,10 +217,15 @@ class _PresetsScreenState extends ConsumerState<PresetsScreen> {
           Row(
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: [
-              Text(
-                l10n.showingTemplatesCount(filteredPresets.length),
-                style: TextStyle(fontSize: 12, color: AppColors.muted(context)),
+              Expanded(
+                child: Text(
+                  l10n.showingTemplatesCount(filteredPresets.length),
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                  style: TextStyle(fontSize: 12, color: AppColors.muted(context)),
+                ),
               ),
+              const SizedBox(width: 8),
               TextButton.icon(
                 onPressed: () => _showCreatePresetDialog(context),
                 icon: const Icon(Icons.add, size: 16),
